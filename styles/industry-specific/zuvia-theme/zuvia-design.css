@@ -72,6 +72,25 @@ body.zuvia-theme header nav .nav-tools a[href*="sign"]:hover {
   color: #fff;
 }
 
+/* Header: an empty TopRibbon element wraps onto its own flex row and pushes the logo, menu and
+   icons about 11px below centre. Hide it while empty and fix the bar height so everything is
+   centred (desktop only, the mobile menu sizes itself). */
+body.zuvia-theme header nav .TopRibbon:not(:has(*)) {
+  display: none;
+}
+
+@media (width >= 900px) {
+  body.zuvia-theme header nav {
+    height: 72px !important;
+    min-height: 72px !important;
+    box-sizing: border-box;
+  }
+
+  body.zuvia-theme header .nav-wrapper {
+    height: 72px;
+  }
+}
+
 /* ---------- Hero: sky photo, big butter headline, black pill button ---------- */
 body.zuvia-theme .hero.block {
   border-radius: var(--zuvia-radius);
