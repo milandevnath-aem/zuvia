@@ -235,7 +235,7 @@ function buildCreateAccountFormDef(config = {}) {
     }] : []),
 
     { id: 'privacyPolicy', name: 'privacyPolicy', fieldType: 'checkbox', label: { value: 'I have read and understand the Privacy and Cookies Policy' }, enum: ['true'], type: 'string', appliedCssClassNames: withConditionalClasses('col-12', showPrivacyPolicy), properties: { colspan: 12 } },
-    { id: 'joinLoyaltyProgram', name: 'joinLoyaltyProgram', fieldType: 'checkbox', label: { value: 'I want to join loyalty program' }, enum: ['true'], type: 'string', appliedCssClassNames: withConditionalClasses('col-12 loyalty-program-field', showLoyaltyProgram), properties: isHallibyVariant ? { colspan: 12 } : { variant: 'switch', alignment: 'horizontal', colspan: 12 } },
+    { id: 'joinLoyaltyProgram', name: 'joinLoyaltyProgram', fieldType: 'checkbox', label: { value: isZuviaVariant ? 'I want to join Zuvia+ Loyalty Program' : 'I want to join loyalty program' }, enum: ['true'], type: 'string', appliedCssClassNames: withConditionalClasses('col-12 loyalty-program-field', showLoyaltyProgram), properties: isHallibyVariant ? { colspan: 12 } : { variant: 'switch', alignment: 'horizontal', colspan: 12 } },
   ];
 
   const brandFields = [
