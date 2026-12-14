@@ -56,20 +56,23 @@ body.zuvia-theme header nav .nav-sections ul > li > a {
   text-transform: uppercase;
 }
 
-body.zuvia-theme header nav .nav-tools a[href*="sign"],
-body.zuvia-theme a.sign-in-btn {
-  border-radius: 999px;
-  border: 1.5px solid var(--zuvia-black);
-  padding: 0.4rem 1.1rem;
-  font-family: var(--zuvia-font-body);
-  font-weight: 600;
-  font-size: 0.8rem;
-  letter-spacing: 0.04em;
-}
+/* Sign-in pill is desktop only: on phones the header shows the user icon instead */
+@media (width >= 900px) {
+  body.zuvia-theme header nav .nav-tools a[href*="sign"],
+  body.zuvia-theme a.sign-in-btn {
+    border-radius: 999px;
+    border: 1.5px solid var(--zuvia-black);
+    padding: 0.4rem 1.1rem;
+    font-family: var(--zuvia-font-body);
+    font-weight: 600;
+    font-size: 0.8rem;
+    letter-spacing: 0.04em;
+  }
 
-body.zuvia-theme header nav .nav-tools a[href*="sign"]:hover {
-  background: var(--zuvia-black);
-  color: #fff;
+  body.zuvia-theme header nav .nav-tools a[href*="sign"]:hover {
+    background: var(--zuvia-black);
+    color: #fff;
+  }
 }
 
 /* Header: an empty TopRibbon element wraps onto its own flex row and pushes the logo, menu and
