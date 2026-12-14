@@ -230,6 +230,7 @@ body.zuvia-theme .cards > ul > li img {
 }
 
 /* ---------- Product tiles: pastel colour blocks, centred captions ---------- */
+body.zuvia-theme main .category-products-lister .cpl-card,
 body.zuvia-theme .cpl-card {
   background: transparent;
   border: 0;
