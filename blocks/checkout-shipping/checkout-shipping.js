@@ -234,7 +234,12 @@ export default async function decorate(block) {
   const showLoyalty = isTruthy(config['show-loyalty'] ?? config.showloyalty);
   const isZuvia = document.body.classList.contains('zuvia-theme');
   const loyaltyFieldName = isZuvia ? 'zuviaLoyalty' : 'lumaLoyalty';
-  const loyaltyLabel = (config['loyalty-label'] || config.loyaltylabel || (isZuvia ? 'I want to join Zuvia+ Loyalty Program' : 'I want to join Luma+ Loyalty Program')).toString().trim();
+  const LUMA_LOYALTY_LABEL = 'I want to join Luma+ Loyalty Program';
+  const ZUVIA_LOYALTY_LABEL = 'I want to join Zuvia+ Loyalty Program';
+  const authoredLoyaltyLabel = (config['loyalty-label'] || config.loyaltylabel || '').toString().trim();
+  let loyaltyLabel = authoredLoyaltyLabel || (isZuvia ? ZUVIA_LOYALTY_LABEL : LUMA_LOYALTY_LABEL);
+  // Universal Editor pre-fills the Luma+ default; show Zuvia+ on Zuvia pages instead.
+  if (isZuvia && loyaltyLabel === LUMA_LOYALTY_LABEL) loyaltyLabel = ZUVIA_LOYALTY_LABEL;
   [...block.children].forEach((row) => {
     row.style.display = 'none';
   });

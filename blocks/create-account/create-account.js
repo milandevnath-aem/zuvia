@@ -246,7 +246,7 @@ function buildCreateAccountFormDef(config = {}) {
     { id: 'shoeSize',     name: 'shoeSize',     fieldType: 'drop-down', label: { value: 'Shoe size'      }, enum: shoeSizes,      enumNames: ['Select...', ...shoeSizes.slice(1)],                               appliedCssClassNames: withConditionalClasses('col-6 luma-preference-field',  isLumaVariant), properties: { colspan: 6  } },
     { id: 'shirtSize',    name: 'shirtSize',    fieldType: 'drop-down', label: { value: 'Shirt size'     }, enum: shirtSizes,     enumNames: ['Select...', 'S', 'M', 'L', 'XL', 'XXL'],                          appliedCssClassNames: withConditionalClasses('col-6 luma-preference-field',  isLumaVariant), properties: { colspan: 6  } },
     { id: 'favoriteColor',name: 'favoriteColor',fieldType: 'drop-down', label: { value: 'Favorite color' }, enum: favoriteColors, enumNames: ['Select...', 'Black', 'Blue', 'Green', 'Orange', 'Pink', 'Purple', 'Red', 'White', 'Yellow'], appliedCssClassNames: withConditionalClasses('col-12 luma-preference-field', isLumaVariant), properties: { colspan: 12 } },
-
+    
     // Zuvia Variant Fields (own ids so they don't collide with the hidden Luma fields)
     ...(isZuviaVariant ? [
       { id: 'heading-zuvia-know-you-better', fieldType: 'heading', label: { value: 'LET US KNOW YOU BETTER' }, appliedCssClassNames: 'col-12 know-you-better-heading' },

@@ -561,7 +561,7 @@ body.zuvia-theme main .join-us .submit-wrapper button:hover {
 }
 
 
-/* Feature Support Cards - Luma Style */
+/* Feature Support Cards - Zuvia Style */
 .cards.feature-support {
     padding: 0;
     margin: 0;
@@ -721,7 +721,7 @@ body.zuvia-theme main .product-detail .recipe-author__role {
   font-family: 'Adobe Clean', sans-serif;
 }
 
-/* Checkbox Labels specifically bolded for Luma */
+/* Checkbox Labels specifically bolded for Zuvia */
 body.zuvia-theme main .product-detail .pd-extra-label {
   color: #2f3138;
   font-family: 'Adobe Clean Bold', sans-serif;
@@ -730,7 +730,7 @@ body.zuvia-theme main .product-detail .pd-extra-label {
 
 /* Checkboxes */
 body.zuvia-theme main .product-detail .pd-extra-checkbox {
-  accent-color: var(--main-accent-color); /* Luma blue */
+  accent-color: var(--main-accent-color); /* accent colour */
   border-radius: 0;
 }
 
@@ -750,12 +750,12 @@ body.zuvia-theme main .product-detail .pd-quantity-select:focus {
   outline: none;
 }
 
-/* Match the default text dropdown arrow to Luma's dark gray */
+/* Match the default text dropdown arrow to Zuvia's dark gray */
 body.zuvia-theme main .product-detail .pd-quantity-select-wrapper::after {
   color: #2f3138;
   font-size: 0.75rem;
 }
-/* ─── Recipe Sidebar Recommendations Overrides - Luma ────────────────── */
+/* ─── Recipe Sidebar Recommendations Overrides - Zuvia ────────────────── */
 
 body.zuvia-theme main .product-detail .recipe-sidebar .pd-rec-title,
 body.zuvia-theme main .product-detail .recipe-sidebar .pd-rec-card-title {
@@ -785,14 +785,14 @@ body.zuvia-theme main .product-detail .recipe-sidebar .pd-rec-card-meta {
 body.zuvia-theme main .product-detail .recipe-sidebar .pd-rec-card-meta::after {
   color: #2f3138;
   border-color: #d8d8d8;
-  border-radius: 0; /* Luma square shape */
+  border-radius: 0; /* Zuvia square shape */
   font-family: 'Adobe Clean Bold', sans-serif;
   text-transform: uppercase;
   font-size: 0.85rem;
 }
 
 body.zuvia-theme main .product-detail .recipe-sidebar .pd-rec-card:hover .pd-rec-card-meta::after {
-  background-color: var(--main-accent-color); /* Luma blue */
+  background-color: var(--main-accent-color); /* accent colour */
   border-color: var(--main-accent-color);
   color: #ffffff;
 }
