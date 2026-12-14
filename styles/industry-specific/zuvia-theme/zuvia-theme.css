@@ -1021,3 +1021,52 @@ body.zuvia-theme header nav[aria-expanded='true'] {
 body.zuvia-theme .checkout-shipping-actions-panel #btn-continue { background: var(--main-accent-color); border-color: var(--main-accent-color); color: #fff; }
 body.zuvia-theme main .cart .cart-checkout-btn { background: var(--main-accent-color); }
 body.zuvia-theme main .cart .cart-checkout-btn:hover { background: #463da0; box-shadow: 0 4px 16px rgb(87 77 198 / 30%); }
+
+/* Registration, sign-in and order summary: replace the default blue with the Zuvia accent */
+body.zuvia-theme main .create-account .field-wrapper.switch input[type="checkbox"]:checked,
+body.zuvia-theme main .create-account input[type="checkbox"]:checked {
+  background: var(--main-accent-color);
+}
+
+body.zuvia-theme main .create-account .submit-wrapper button,
+body.zuvia-theme main .sign-in .submit-wrapper button {
+  background: var(--main-accent-color);
+  box-shadow: 0 2px 8px rgb(87 77 198 / 20%);
+}
+
+body.zuvia-theme main .create-account .submit-wrapper button:hover,
+body.zuvia-theme main .sign-in .submit-wrapper button:hover {
+  background: #463da0;
+  box-shadow: 0 4px 12px rgb(87 77 198 / 30%);
+}
+
+body.zuvia-theme main .sign-in {
+  --form-button-background-color: var(--main-accent-color);
+  --form-button-background-hover-color: #463da0;
+}
+
+body.zuvia-theme main .sign-in input[type="text"]:focus,
+body.zuvia-theme main .sign-in input[type="email"]:focus,
+body.zuvia-theme main .sign-in input[type="password"]:focus {
+  border-color: var(--main-accent-color);
+  box-shadow: 0 0 0 3px rgb(87 77 198 / 15%);
+}
+
+body.zuvia-theme main .sign-in .create-account-link {
+  border-color: var(--main-accent-color);
+  color: var(--main-accent-color);
+}
+
+body.zuvia-theme main .sign-in .create-account-link:hover {
+  background: var(--main-accent-color);
+  color: #fff;
+  box-shadow: 0 2px 8px rgb(87 77 198 / 20%);
+}
+
+body.zuvia-theme main .order-summary .order-summary-btn-confirm {
+  background: var(--main-accent-color);
+}
+
+body.zuvia-theme main .order-summary .order-summary-btn-confirm:hover {
+  background: #463da0;
+}
