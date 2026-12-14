@@ -54,18 +54,12 @@
 
 ## Task 0: Setup
 
-- [ ] **Step 1: Branch.** Preview at `https://zuvia-theme--zuvia--milandevnath-aem.aem.page/`.
+- [x] **Step 1: Branch.** Created `zuvia-theme` 14 Dec 2026. **Implementers commit only and never push.** Pushing (which deploys the branch preview) waits for the user's OK; the browser checks run after that push. Preview at `https://zuvia-theme--zuvia--milandevnath-aem.aem.page/`.
 ```powershell
 git checkout -b zuvia-theme
 ```
-- [ ] **Step 2: Install dev deps.** `node_modules` is missing, and the husky lint hook needs it.
-```powershell
-npm ci
-```
-- [ ] **Step 3: Baseline lint.** Note the error count.
-```powershell
-npm run lint 2>&1 | Select-Object -Last 5
-```
+- [x] **Step 2: No `npm ci`.** Don't install. `npm ci` runs `prepare` (husky), which turns on `.husky/pre-commit.mjs`, and that hook runs `npm run build:json` whenever a `_*.json` model is staged. That would break the no-build rule. Hooks are currently off (`core.hooksPath` unset).
+- [x] **Step 3: Checks without lint.** ESLint and Stylelint aren't installed. Instead, check every edited JS file with `node --check <file>`, every JSON file with `node -e "JSON.parse(require('fs').readFileSync('<file>','utf8'))"`, and CSS by brace balance plus a browser check.
 
 ---
 
@@ -88,7 +82,7 @@ npm run lint 2>&1 | Select-Object -Last 5
 body.zuvia-theme .TopRibbon { display: flex; justify-content: center; background-color: #fafafa; }
 body.zuvia-theme .TopRibbon .TopRibbon__image { height: 30px; }
 ```
-- [ ] **Step 5: Hero. Blocked on Open Question 1.** Default: no hero change.
+- [x] **Step 5: Hero. Ruled (a), 14 Dec 2026:** no hero change in this plan.
 - [ ] **Step 6: Import.** In `styles/styles.css`, add this after line 22 (last theme import), so Zuvia sits after the existing brands:
 ```css
 @import url('./industry-specific/zuvia-theme/zuvia-theme.css');
@@ -98,12 +92,10 @@ body.zuvia-theme .TopRibbon .TopRibbon__image { height: 30px; }
 { "name": "Zuvia Theme", "value": "zuvia-theme" }
 ```
 - [x] **Step 8: Root model.** Hand-add the same option to `component-models.json`, then check all 3 files parse with `node -e "JSON.parse(...)"`. **Done 14 Dec 2026, together with Step 7.**
-- [ ] **Step 9: Lint, commit, push.**
+- [ ] **Step 9: Lint, commit.**
 ```powershell
-npm run lint:css
 git add styles models component-models.json
 git commit -m "feat(theme): add zuvia-theme stylesheet and theme option"
-git push -u origin zuvia-theme
 ```
 - [ ] **Step 10: Verify.** On the branch preview, run `document.body.className = document.body.className.replace('luma-theme','zuvia-theme')` in the console, then check:
   - `getComputedStyle(document.body).getPropertyValue('--main-accent-color').trim()` returns `#574DC6`
@@ -134,11 +126,9 @@ Zuvia starts with the same sizes, but they are its own values and can change wit
 body.zuvia-theme .checkout-shipping-actions-panel #btn-continue { background: var(--main-accent-color); border-color: var(--main-accent-color); color: #fff; }
 ```
 Leave `checkout-shipping.css` unchanged.
-- [ ] **Step 5: Lint, commit, push.**
+- [ ] **Step 5: Lint, commit.**
 ```powershell
-npm run lint
 git commit -am "feat(zuvia): cart header, image sizes and checkout button for zuvia-theme"
-git push
 ```
 - [ ] **Step 6: Verify (with the body class switched as in Task 1 Step 10):**
   - `document.querySelector('header .cart-icon') !== null`
@@ -173,10 +163,9 @@ console.assert(os('Zuvia:skincare') === 'skincare');
 console.assert(os('luma:gear') === 'gear');
 console.log('OK');
 ```
-- [ ] **Step 4: Commit, push.**
+- [ ] **Step 4: Commit.**
 ```powershell
 git commit -am "feat(zuvia): strip zuvia: category prefix in cart and order summary"
-git push
 ```
 - [ ] **Step 5: Verify.** With a `zuvia:` product in the cart, the recommendation card shows `WOMEN / TOPS` and the order summary shows `Women / Tops`.
 
@@ -187,7 +176,7 @@ git push
 **Files:** `blocks/create-account/_create-account.json`, `blocks/create-account/create-account.js`, `zuvia-theme.css` (or `create-account.css`), `component-models.json` (hand-edit the same `Zuvia` option, about line 4575).
 
 **Interfaces:**
-- Produces: variant `zuvia`. Form field ids and names `zuviaShoeSize`, `zuviaShirtSize`, `zuviaFavoriteColor`. **Blocked on Open Question 2 for the final field list.** These 3 are the default.
+- Produces: variant `zuvia`. Form field ids and names `zuviaShoeSize`, `zuviaShirtSize`, `zuviaFavoriteColor`. Ruled 14 Dec 2026: use these 3 for now. Swap them later if Zuvia needs other fields.
 
 - [ ] **Step 1: Model.** Append `{ "name": "Zuvia", "value": "zuvia" }` to the variant `options` in `_create-account.json`.
 - [ ] **Step 2: Own flag.** Add after line 172 (the last `is…Variant`):
@@ -205,12 +194,10 @@ const isZuviaVariant = variant === 'zuvia' || document.body.classList.contains('
 ```
 Don't touch the Luma field lines or `isLumaVariant`.
 - [ ] **Step 4: Styling.** If `luma-preference-field` has rules anywhere (`grep -rn luma-preference-field styles blocks`), copy them as `.zuvia-preference-field` into `zuvia-theme.css`. If nothing turns up, skip this step.
-- [ ] **Step 5: Hand-edit root model, lint, commit, push.**
+- [ ] **Step 5: Hand-edit root model, lint, commit.**
 ```powershell
-npm run lint
 git add blocks/create-account styles component-models.json
 git commit -m "feat(create-account): add zuvia variant with its own preference fields"
-git push
 ```
 - [ ] **Step 6: Verify.** On a test page with variant Zuvia:
   - The 3 Zuvia fields show.
@@ -238,11 +225,9 @@ const loyaltyField = isZuvia ? 'zuviaLoyalty' : 'lumaLoyalty';
 - [ ] **Step 3: Label default (231).** Use `isZuvia ? 'I want to join Zuvia+ Loyalty Program' : 'I want to join Luma+ Loyalty Program'` as the fallback. The authored `loyalty-label` still takes priority.
 - [ ] **Step 4: Submit (188-202).** Read the control and value through `loyaltyField`. Send `{ loyaltyConsent }` when `isZuvia`, otherwise send `{ joinLumaLoyaltyConsent }` as today.
 - [ ] **Step 5: Leave the rest alone.** `join-us.js` already sends `loyaltyConsent` for non-`luma3` projects. The `luma3` check in `create-account.js:515` stays. `_checkout-shipping.json` keeps the Luma+ default, so tell the user to clear or retype the label on Zuvia checkout blocks.
-- [ ] **Step 6: Lint, commit, push.**
+- [ ] **Step 6: Lint, commit.**
 ```powershell
-npm run lint
 git commit -am "feat(checkout-shipping): Zuvia+ loyalty field and loyaltyConsent on zuvia-theme"
-git push
 ```
 - [ ] **Step 7: Verify.**
   - On `zuvia-theme` checkout, the checkbox `name` is `zuviaLoyalty` and the label says Zuvia+. After Continue, the dataLayer update carries `loyaltyConsent` and no `joinLumaLoyaltyConsent`.
@@ -260,9 +245,9 @@ git push
 
 ---
 
-## Open Questions
+## Open Questions: rulings for this run (14 Dec 2026)
 
-1. **Hero (Task 1 Step 5).** (a) Leave photo heroes alone and offer the sky/butter accents as an author-chosen section style, or (b) style every `.hero` sky-blue with a yellow headline. **Recommend (a).**
-2. **Registration fields (Task 4).** Should Zuvia keep shoe size, shirt size and favourite colour (the default here), or use different fields, for example skincare preferences?
-3. **Exact hex values.** Confirm in Figma. Only the variables at the top of `zuvia-theme.css` change.
-4. **Where it lands.** Branch + PR (default) or straight to `main`?
+1. **Hero (Task 1 Step 5).** (a) Leave photo heroes alone and offer the sky/butter accents as an author-chosen section style, or (b) style every `.hero` sky-blue with a yellow headline. **Ruled (a).**
+2. **Registration fields (Task 4).** Should Zuvia keep shoe size, shirt size and favourite colour (the default here), or use different fields, for example skincare preferences? **Ruled: keep the 3 for now.**
+3. **Exact hex values.** Confirm in Figma. Only the variables at the top of `zuvia-theme.css` change. **Ruled: use the sampled values for now.**
+4. **Where it lands.** Branch + PR (default) or straight to `main`? **Ruled: branch `zuvia-theme`, no push or merge without the user's OK.**
