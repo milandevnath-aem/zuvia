@@ -1010,3 +1010,12 @@ body.zuvia-theme a.sign-in-btn::after, body.zuvia-theme header nav .nav-tools a[
 
 body.zuvia-theme .TopRibbon { display: flex; justify-content: center; background-color: #fafafa; }
 body.zuvia-theme .TopRibbon .TopRibbon__image { height: 30px; }
+
+body.zuvia-theme header nav[aria-expanded='true'] {
+  min-height: 0;
+  overflow: visible;
+  padding: 0;
+  height: auto;
+}
+
+body.zuvia-theme .checkout-shipping-actions-panel #btn-continue { background: var(--main-accent-color); border-color: var(--main-accent-color); color: #fff; }
