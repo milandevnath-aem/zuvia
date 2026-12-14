@@ -170,6 +170,7 @@ function buildCreateAccountFormDef(config = {}) {
   const isHallibyVariant  = variant === 'halliby' || document.body.classList.contains('halliby-theme');
   const isBodeaVariant    = variant === 'bodea';
   const isExpNewsVariant  = variant === 'expnews' || document.body.classList.contains('expnews-theme');
+  const isZuviaVariant    = variant === 'zuvia' || document.body.classList.contains('zuvia-theme');
 
   const isWizard                   = normalizeVariant(config['form-layout']) === 'wizard';
   const showCreditCard             = isTruthy(config.showcreditcard);
@@ -246,6 +247,14 @@ function buildCreateAccountFormDef(config = {}) {
     { id: 'shirtSize',    name: 'shirtSize',    fieldType: 'drop-down', label: { value: 'Shirt size'     }, enum: shirtSizes,     enumNames: ['Select...', 'S', 'M', 'L', 'XL', 'XXL'],                          appliedCssClassNames: withConditionalClasses('col-6 luma-preference-field',  isLumaVariant), properties: { colspan: 6  } },
     { id: 'favoriteColor',name: 'favoriteColor',fieldType: 'drop-down', label: { value: 'Favorite color' }, enum: favoriteColors, enumNames: ['Select...', 'Black', 'Blue', 'Green', 'Orange', 'Pink', 'Purple', 'Red', 'White', 'Yellow'], appliedCssClassNames: withConditionalClasses('col-12 luma-preference-field', isLumaVariant), properties: { colspan: 12 } },
     
+    // Zuvia Variant Fields (own ids so they don't collide with the hidden Luma fields)
+    ...(isZuviaVariant ? [
+      { id: 'heading-zuvia-know-you-better', fieldType: 'heading', label: { value: 'LET US KNOW YOU BETTER' }, appliedCssClassNames: 'col-12 know-you-better-heading' },
+      { id: 'zuviaShoeSize', name: 'zuviaShoeSize', fieldType: 'drop-down', label: { value: 'Shoe size' }, enum: shoeSizes, enumNames: ['Select...', ...shoeSizes.slice(1)], appliedCssClassNames: 'col-6 zuvia-preference-field', properties: { colspan: 6 } },
+      { id: 'zuviaShirtSize', name: 'zuviaShirtSize', fieldType: 'drop-down', label: { value: 'Shirt size' }, enum: shirtSizes, enumNames: ['Select...', 'S', 'M', 'L', 'XL', 'XXL'], appliedCssClassNames: 'col-6 zuvia-preference-field', properties: { colspan: 6 } },
+      { id: 'zuviaFavoriteColor', name: 'zuviaFavoriteColor', fieldType: 'drop-down', label: { value: 'Favorite color' }, enum: favoriteColors, enumNames: ['Select...', 'Black', 'Blue', 'Green', 'Orange', 'Pink', 'Purple', 'Red', 'White', 'Yellow'], appliedCssClassNames: 'col-12 zuvia-preference-field', properties: { colspan: 12 } },
+    ] : []),
+
     // Frescopa Variant Field
     ...(isFrescopaVariant ? [{ id: 'frescopaOwner', name: 'frescopaOwner', fieldType: 'drop-down', label: { value: 'Do you already have a Frescopa machine?' }, placeholder: 'Do you already have a Frescopa machine?', enum: ['yes', 'no'], enumNames: ['Yes', 'No'], type: 'string', properties: { colspan: 12 }, appliedCssClassNames: 'col-12 frescopa-machine-field' }] : []),
     

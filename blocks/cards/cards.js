@@ -230,12 +230,15 @@ export default function decorate(block) {
     
     ul.append(li);
   });
-  const cardPictureBreakpoints = document.body.classList.contains('luma-theme')
+  let cardPictureBreakpoints = document.body.classList.contains('luma-theme')
     ? [
       { media: '(min-width: 600px)', width: '600' },
       { width: '400' },
     ]
     : [{ width: '750' }];
+  if (document.body.classList.contains('zuvia-theme')) {
+    cardPictureBreakpoints = [{ media: '(min-width: 600px)', width: '600' }, { width: '400' }];
+  }
 
   ul.querySelectorAll('picture > img').forEach((img) => {
     const optimizedPic = createOptimizedPicture(img.src, img.alt, false, cardPictureBreakpoints);
