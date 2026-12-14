@@ -1,0 +1,312 @@
+/*
+ * Zuvia design system, applied on top of the Luma layout (zuvia-theme.css).
+ * Source: the Zuvia page of the ENT Toolkit Figma file.
+ *   Palette:  black #000, butter #FBFAA6, sky #A8CAE7, purple #574DC6, light grey #F5F5F5
+ *   Type:     Futura PT Cond for headlines, Neulis Sans for copy (Adobe Fonts)
+ *   Shape:    11px radius on frames and photos, black pill buttons
+ * The font stacks name the Adobe Fonts families first, so attaching a Typekit kit that
+ * contains them takes over from the Google Fonts stand-ins loaded below.
+ */
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap');
+
+body.zuvia-theme {
+  --zuvia-black: #000;
+  --zuvia-butter: #fbfaa6;
+  --zuvia-sky: #a8cae7;
+  --zuvia-purple: #574dc6;
+  --zuvia-purple-dark: #463da0;
+  --zuvia-grey: #f5f5f5;
+  --zuvia-butter-soft: #fdfcd6;
+  --zuvia-sky-soft: #d6e6f3;
+  --zuvia-purple-soft: #dddaf5;
+  --zuvia-radius: 11px;
+  --zuvia-font-head: 'futura-pt-condensed', 'Futura PT Cond', 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --zuvia-font-body: 'neulis-sans', 'Neulis Sans', 'Outfit', 'Helvetica Neue', Arial, sans-serif;
+
+  --body-font-family: var(--zuvia-font-body);
+  --light-font-family: var(--zuvia-font-body);
+  --heading-font-family: var(--zuvia-font-head);
+  --extra-font-family: var(--zuvia-font-head);
+  --black-font-family: var(--zuvia-font-head);
+  --main-accent-color: var(--zuvia-purple);
+
+  font-family: var(--zuvia-font-body);
+}
+
+/* Headlines: condensed, bold, uppercase, tight leading */
+body.zuvia-theme h1,
+body.zuvia-theme h2,
+body.zuvia-theme h3,
+body.zuvia-theme h4,
+body.zuvia-theme h5,
+body.zuvia-theme h6 {
+  font-family: var(--zuvia-font-head);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  line-height: 1.05;
+}
+
+/* ---------- Header ---------- */
+body.zuvia-theme header nav .nav-sections ul > li > a {
+  font-family: var(--zuvia-font-body);
+  font-weight: 600;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+body.zuvia-theme header nav .nav-tools a[href*="sign"],
+body.zuvia-theme a.sign-in-btn {
+  border-radius: 999px;
+  border: 1.5px solid var(--zuvia-black);
+  padding: 0.4rem 1.1rem;
+  font-family: var(--zuvia-font-body);
+  font-weight: 600;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+}
+
+body.zuvia-theme header nav .nav-tools a[href*="sign"]:hover {
+  background: var(--zuvia-black);
+  color: #fff;
+}
+
+/* ---------- Hero: sky photo, big butter headline, black pill button ---------- */
+body.zuvia-theme .hero.block {
+  border-radius: var(--zuvia-radius);
+  overflow: hidden;
+}
+
+body.zuvia-theme .hero h2,
+body.zuvia-theme .hero h1 {
+  color: var(--zuvia-butter);
+  font-family: var(--zuvia-font-head);
+  font-weight: 800;
+  font-size: clamp(2.25rem, 6.5vw, 5rem);
+  line-height: 0.95;
+  letter-spacing: 0.005em;
+  text-shadow: none;
+}
+
+body.zuvia-theme .hero p {
+  font-family: var(--zuvia-font-body);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+/* ---------- Buttons: black pills, small uppercase label ---------- */
+body.zuvia-theme .hero .button-container a.button,
+body.zuvia-theme .hero a.button,
+body.zuvia-theme .cards .button-container a,
+body.zuvia-theme .cards .cta-button a,
+body.zuvia-theme main .button-container a.button.primary,
+body.zuvia-theme .default-content-wrapper .button-container a.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--zuvia-black);
+  border: 2px solid var(--zuvia-black);
+  color: #fff;
+  border-radius: 999px;
+  padding: 0.7rem 1.9rem;
+  font-family: var(--zuvia-font-body);
+  font-weight: 700;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  box-shadow: none;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+body.zuvia-theme .hero .button-container a.button:hover,
+body.zuvia-theme .hero a.button:hover,
+body.zuvia-theme .cards .button-container a:hover,
+body.zuvia-theme .cards .cta-button a:hover,
+body.zuvia-theme main .button-container a.button.primary:hover,
+body.zuvia-theme .default-content-wrapper .button-container a.button:hover {
+  background: var(--zuvia-purple);
+  border-color: var(--zuvia-purple);
+  color: #fff;
+}
+
+/* Transactional buttons keep the purple accent but take the pill shape */
+body.zuvia-theme main .create-account .submit-wrapper button,
+body.zuvia-theme main .sign-in .submit-wrapper button,
+body.zuvia-theme main .sign-in .create-account-link,
+body.zuvia-theme main .order-summary .order-summary-btn,
+body.zuvia-theme main .cart .cart-checkout-btn,
+body.zuvia-theme .checkout-shipping-actions-panel button {
+  border-radius: 999px;
+  font-family: var(--zuvia-font-body);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+/* The base .cta-button rule uses !important, so the CTA overrides must too */
+body.zuvia-theme .cta-button a.button {
+  background-color: var(--zuvia-black) !important;
+  border: 2px solid var(--zuvia-black) !important;
+  color: #fff !important;
+  border-radius: 999px;
+  padding: 0.7rem 1.9rem !important;
+  font-family: var(--zuvia-font-body);
+  font-weight: 700;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  box-shadow: none;
+}
+
+body.zuvia-theme .cta-button a.button::after {
+  content: none !important;
+  display: none !important;
+}
+
+body.zuvia-theme .cta-button a.button:hover {
+  background-color: var(--zuvia-purple) !important;
+  border-color: var(--zuvia-purple) !important;
+  color: #fff !important;
+  box-shadow: none;
+}
+
+/* Photo fills the tile (square crops), tile colour only shows while loading */
+body.zuvia-theme main .category-products-lister .cpl-card-media {
+  height: auto;
+  aspect-ratio: 1 / 1;
+}
+
+body.zuvia-theme main .category-products-lister .cpl-card-media img {
+  object-fit: cover;
+  filter: none;
+}
+
+/* The empty content-card slot (filled only when a campaign is running) leaves a 300px hole */
+body.zuvia-theme .section.ContentCardContainer:empty {
+  display: none;
+}
+
+/* Caption bar on the article cards */
+body.zuvia-theme .cards .card-bottom-overlay a.button {
+  font-family: var(--zuvia-font-head);
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* ---------- Section titles: centred, uppercase, condensed ---------- */
+body.zuvia-theme .cards-container .default-content-wrapper h2,
+body.zuvia-theme .category-products-lister-container .default-content-wrapper h2,
+body.zuvia-theme .category-products-lister-container .default-content-wrapper h3 {
+  text-align: center;
+  font-size: clamp(1.75rem, 3.2vw, 2.6rem);
+  margin: 2.5rem 0 1.5rem;
+}
+
+body.zuvia-theme .category-products-lister-container .button-container {
+  margin: 1.75rem 0 2.5rem;
+}
+
+/* Form headings in black instead of the block default navy */
+body.zuvia-theme main .create-account h1,
+body.zuvia-theme main .create-account h2,
+body.zuvia-theme main .create-account .heading-wrapper,
+body.zuvia-theme main .sign-in h1,
+body.zuvia-theme main .sign-in h2 {
+  color: var(--zuvia-black);
+}
+
+/* ---------- Image cards: rounded photos, no borders ---------- */
+body.zuvia-theme .cards > ul > li {
+  border: 0;
+  border-radius: var(--zuvia-radius);
+  overflow: hidden;
+  box-shadow: none;
+}
+
+body.zuvia-theme .cards > ul > li img {
+  border-radius: 0;
+}
+
+/* ---------- Product tiles: pastel colour blocks, centred captions ---------- */
+body.zuvia-theme .cpl-card {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  text-align: center;
+}
+
+body.zuvia-theme .cpl-card-media {
+  border-radius: var(--zuvia-radius);
+  overflow: hidden;
+  background: var(--zuvia-grey);
+}
+
+body.zuvia-theme .cpl-card-wrapper:nth-child(4n + 1) .cpl-card-media {
+  background: var(--zuvia-butter-soft);
+}
+
+body.zuvia-theme .cpl-card-wrapper:nth-child(4n + 2) .cpl-card-media {
+  background: var(--zuvia-sky-soft);
+}
+
+body.zuvia-theme .cpl-card-wrapper:nth-child(4n + 3) .cpl-card-media {
+  background: var(--zuvia-purple-soft);
+}
+
+body.zuvia-theme .cpl-card-wrapper:nth-child(4n) .cpl-card-media {
+  background: var(--zuvia-grey);
+}
+
+body.zuvia-theme .cpl-card-meta {
+  padding: 0.85rem 0.25rem 0.5rem;
+}
+
+body.zuvia-theme .cpl-card-category {
+  font-family: var(--zuvia-font-body);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #6b6b6b;
+}
+
+body.zuvia-theme .cpl-card-title {
+  font-family: var(--zuvia-font-body);
+  font-weight: 500;
+  font-size: 0.95rem;
+  text-transform: none;
+  letter-spacing: 0;
+  line-height: 1.3;
+  color: var(--zuvia-black);
+}
+
+/* ---------- Footer: solid black block, inverted logo ---------- */
+body.zuvia-theme footer {
+  background-color: var(--zuvia-black);
+  color: #fff;
+}
+
+body.zuvia-theme footer .footer,
+body.zuvia-theme footer .footer p,
+body.zuvia-theme footer .footer a {
+  color: #fff;
+}
+
+body.zuvia-theme footer .footer a {
+  font-family: var(--zuvia-font-body);
+  font-weight: 600;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+body.zuvia-theme footer .footer a:hover {
+  color: var(--zuvia-butter);
+}
+
+body.zuvia-theme footer .footer img {
+  filter: invert(1);
+}
