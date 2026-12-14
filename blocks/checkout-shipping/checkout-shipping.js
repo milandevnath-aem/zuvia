@@ -188,6 +188,9 @@ function attachSubmitHandler(block, config) {
       const lumaLoyaltyControl = form.querySelector('[name="lumaLoyalty"]');
       const shouldSendJoinLumaLoyaltyConsent = isElementAvailableAndVisible(lumaLoyaltyControl);
       const joinLumaLoyaltyConsent = Boolean(data.lumaLoyalty);
+      const zuviaLoyaltyControl = form.querySelector('[name="zuviaLoyalty"]');
+      const shouldSendZuviaLoyaltyConsent = isElementAvailableAndVisible(zuviaLoyaltyControl);
+      const loyaltyConsent = Boolean(data.zuviaLoyalty);
       const baseFormUpdates = buildFormDataLayerUpdates(form, DEFAULT_FORM_FIELD_MAP) || {};
 
       if (typeof window.updateDataLayer === 'function') {
@@ -200,6 +203,7 @@ function attachSubmitHandler(block, config) {
             paymentType,
             createAccountConsent,
             ...(shouldSendJoinLumaLoyaltyConsent ? { joinLumaLoyaltyConsent } : {}),
+            ...(shouldSendZuviaLoyaltyConsent ? { loyaltyConsent } : {}),
           },
           true
         );
@@ -228,7 +232,9 @@ export default async function decorate(block) {
   const config = readBlockConfig(block) || {};
   const showCardNumberField = isTruthy(config.showcardnumberfield ?? config['show-card-number-field']);
   const showLoyalty = isTruthy(config['show-loyalty'] ?? config.showloyalty);
-  const loyaltyLabel = (config['loyalty-label'] || config.loyaltylabel || 'I want to join Luma+ Loyalty Program').toString().trim();
+  const isZuvia = document.body.classList.contains('zuvia-theme');
+  const loyaltyFieldName = isZuvia ? 'zuviaLoyalty' : 'lumaLoyalty';
+  const loyaltyLabel = (config['loyalty-label'] || config.loyaltylabel || (isZuvia ? 'I want to join Zuvia+ Loyalty Program' : 'I want to join Luma+ Loyalty Program')).toString().trim();
   [...block.children].forEach((row) => {
     row.style.display = 'none';
   });
@@ -394,8 +400,8 @@ export default async function decorate(block) {
               ...(showLoyalty
                 ? [
                     {
-                      id: 'lumaLoyalty',
-                      name: 'lumaLoyalty',
+                      id: loyaltyFieldName,
+                      name: loyaltyFieldName,
                       fieldType: 'checkbox',
                       label: { value: loyaltyLabel },
                       enum: ['true'],
