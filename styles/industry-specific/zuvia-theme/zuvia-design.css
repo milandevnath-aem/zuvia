@@ -494,6 +494,39 @@ body.zuvia-theme .cards > ul > li.teaser-overlay.card-bottom-overlay:nth-child(3
   color: #fff;
 }
 
+/* Caption title (shown next to the link on the Journal page): dark on butter and sky, white on purple */
+body.zuvia-theme .cards > ul > li.teaser-overlay.card-bottom-overlay .cards-card-body p:not(.button-container) {
+  color: var(--zuvia-black);
+  font-family: var(--zuvia-font-head);
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+body.zuvia-theme .cards > ul > li.teaser-overlay.card-bottom-overlay:nth-child(3n) .cards-card-body p:not(.button-container) {
+  color: #fff;
+}
+
+/* Hover on the editorial cards: photo eases in, caption flips to an accent colour */
+body.zuvia-theme .cards > ul > li.teaser-overlay.card-bottom-overlay .cards-card-image img {
+  transition: transform 0.4s ease;
+}
+
+body.zuvia-theme .cards > ul > li.teaser-overlay.card-bottom-overlay:hover .cards-card-image img {
+  transform: scale(1.05);
+}
+
+body.zuvia-theme .cards > ul > li.teaser-overlay.card-bottom-overlay .cards-card-body a.button {
+  transition: color 0.2s ease;
+}
+
+body.zuvia-theme .cards > ul > li.teaser-overlay.card-bottom-overlay:hover .cards-card-body a.button {
+  color: var(--zuvia-purple) !important;
+}
+
+body.zuvia-theme .cards > ul > li.teaser-overlay.card-bottom-overlay:nth-child(3n):hover .cards-card-body a.button {
+  color: var(--zuvia-butter) !important;
+}
+
 /* ---------- Hero: no dark text panel, the photo itself is darkened a little for legibility ---------- */
 body.zuvia-theme .hero.block.overlay div:nth-child(2),
 body.zuvia-theme .hero.image-background-text-left div:nth-child(2),
@@ -641,4 +674,9 @@ body.zuvia-theme header nav .nav-tools .cart-icon .cart-badge {
     justify-content: center;
     padding: 3rem 0;
   }
+}
+
+/* ----- Breathing room above the footer when a page ends in text, cards or a product list ----- */
+body.zuvia-theme main > .section:last-child > :is(.default-content-wrapper, .cards-wrapper, .category-products-lister-wrapper):last-child {
+  padding-bottom: 4rem;
 }
