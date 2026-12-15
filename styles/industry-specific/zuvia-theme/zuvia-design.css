@@ -591,3 +591,43 @@ body.zuvia-theme header nav .nav-tools .cart-icon .cart-badge {
   color: #fff;
   box-shadow: 0 0 0 2px #fff;
 }
+
+/* ----- Sign in: the photo runs the full height of the page ----- */
+@media (width >= 900px) {
+  body.zuvia-theme main .section.sign-in-container {
+    box-sizing: border-box;
+    padding: 90px 0 0 !important;
+    align-items: stretch;
+    min-height: max(710px, 100vh);
+  }
+
+  body.zuvia-theme main .section.sign-in-container .default-content-wrapper {
+    display: flex;
+  }
+
+  body.zuvia-theme main .section.sign-in-container .default-content-wrapper p {
+    display: flex;
+    flex: 1;
+    margin: 0;
+  }
+
+  body.zuvia-theme main .section.sign-in-container .default-content-wrapper picture {
+    display: block;
+    flex: 1;
+  }
+
+  body.zuvia-theme main .section.sign-in-container .default-content-wrapper img {
+    width: 100%;
+    height: 100%;
+    border-radius: 0;
+    object-fit: cover;
+    object-position: center top;
+  }
+
+  body.zuvia-theme main .section.sign-in-container .sign-in-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 0;
+  }
+}
