@@ -603,6 +603,7 @@ body.zuvia-theme header nav .nav-tools .cart-icon .cart-badge {
 
   body.zuvia-theme main .section.sign-in-container .default-content-wrapper {
     display: flex;
+    position: relative;
   }
 
   body.zuvia-theme main .section.sign-in-container .default-content-wrapper p {
@@ -617,6 +618,8 @@ body.zuvia-theme header nav .nav-tools .cart-icon .cart-badge {
   }
 
   body.zuvia-theme main .section.sign-in-container .default-content-wrapper img {
+    position: absolute;
+    inset: 0;
     width: 100%;
     height: 100%;
     border-radius: 0;
