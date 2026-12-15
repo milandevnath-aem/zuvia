@@ -433,3 +433,126 @@ body.zuvia-theme ::selection {
   background: var(--zuvia-sky);
   color: var(--zuvia-black);
 }
+
+/* ---------- Image cards, redesigned (poster style) ---------- */
+/* 1. Catalog cards: tall photo, dark fade at the bottom, big condensed butter headline, purple pill */
+body.zuvia-theme .cards > ul > li.teaser-overlay:not(.card-bottom-overlay) {
+  border: 0;
+  border-radius: var(--zuvia-radius);
+  box-shadow: none;
+  overflow: hidden;
+}
+
+body.zuvia-theme .cards > ul > li.teaser-overlay:not(.card-bottom-overlay) .cards-card-image {
+  aspect-ratio: 4 / 5;
+}
+
+body.zuvia-theme .cards > ul > li.teaser-overlay:not(.card-bottom-overlay) .cards-card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: linear-gradient(to top, rgb(0 0 0 / 70%) 0%, rgb(0 0 0 / 0%) 62%) !important;
+}
+
+body.zuvia-theme .cards > ul > li.teaser-overlay:not(.card-bottom-overlay) .cards-card-body p {
+  margin: 0;
+  font-family: var(--zuvia-font-head);
+  font-weight: 800;
+  font-size: clamp(1.7rem, 2.6vw, 2.4rem);
+  line-height: 1;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  color: var(--zuvia-butter);
+}
+
+body.zuvia-theme .cards > ul > li.teaser-overlay:not(.card-bottom-overlay) .cards-card-body p.button-container {
+  font-size: 1rem;
+}
+
+body.zuvia-theme .cards > ul > li.teaser-overlay:not(.card-bottom-overlay) .cta-button a.button {
+  background-color: var(--zuvia-purple) !important;
+  border-color: var(--zuvia-purple) !important;
+  color: #fff !important;
+}
+
+body.zuvia-theme .cards > ul > li.teaser-overlay:not(.card-bottom-overlay) .cta-button a.button:hover {
+  background-color: #fff !important;
+  border-color: #fff !important;
+  color: var(--zuvia-black) !important;
+}
+
+/* 2. Editorial cards: rounded photo with a solid colour block caption underneath */
+body.zuvia-theme .cards > ul > li.teaser-overlay.card-bottom-overlay {
+  border: 0;
+  border-radius: var(--zuvia-radius);
+  box-shadow: none;
+  overflow: hidden;
+}
+
+body.zuvia-theme .cards > ul > li.teaser-overlay.card-bottom-overlay .cards-card-image {
+  aspect-ratio: 4 / 3;
+  flex-grow: 0;
+}
+
+body.zuvia-theme .cards > ul > li.teaser-overlay.card-bottom-overlay .cards-card-body {
+  position: static;
+  width: 100%;
+  height: auto;
+  flex: 0 0 auto;
+  padding: 1.1rem 1.25rem !important;
+  background: var(--zuvia-butter) !important;
+}
+
+body.zuvia-theme .cards > ul > li.teaser-overlay.card-bottom-overlay:nth-child(3n + 2) .cards-card-body {
+  background: var(--zuvia-sky) !important;
+}
+
+body.zuvia-theme .cards > ul > li.teaser-overlay.card-bottom-overlay:nth-child(3n) .cards-card-body {
+  background: var(--zuvia-purple) !important;
+}
+
+body.zuvia-theme .cards > ul > li.teaser-overlay.card-bottom-overlay .cards-card-body a.button {
+  color: var(--zuvia-black);
+  font-family: var(--zuvia-font-head);
+  font-weight: 800;
+  font-size: 1.6rem;
+  letter-spacing: 0.02em;
+  overflow: visible;
+  padding-inline: 0.25rem !important;
+  white-space: nowrap;
+}
+
+body.zuvia-theme .cards > ul > li.teaser-overlay.card-bottom-overlay:nth-child(3n) .cards-card-body a.button {
+  color: #fff;
+}
+
+/* ---------- Hero: no dark text panel, the photo itself is darkened a little for legibility ---------- */
+body.zuvia-theme .hero.block.overlay div:nth-child(2),
+body.zuvia-theme .hero.image-background-text-left div:nth-child(2),
+body.zuvia-theme .hero.image-background-text-right div:nth-child(2) {
+  background: transparent;
+  padding: 20px;
+}
+
+body.zuvia-theme .hero.image-background-text-right div:nth-child(2) {
+  margin-right: 5%;
+}
+
+body.zuvia-theme .hero.image-background-text-left div:nth-child(2) {
+  margin-left: 5%;
+}
+
+body.zuvia-theme .hero.block.overlay picture,
+body.zuvia-theme .hero.image-background-text-left picture,
+body.zuvia-theme .hero.image-background-text-right picture {
+  filter: brightness(0.68);
+}
+
+/* A soft shadow keeps the butter headline readable on bright photos */
+body.zuvia-theme .hero h1,
+body.zuvia-theme .hero h2 {
+  text-shadow: 0 2px 14px rgb(0 0 0 / 40%);
+}
