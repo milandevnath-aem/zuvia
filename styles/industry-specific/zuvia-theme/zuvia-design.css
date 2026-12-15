@@ -333,3 +333,103 @@ body.zuvia-theme footer .footer a:hover {
 body.zuvia-theme footer .footer img {
   filter: invert(1);
 }
+
+/* ---------- Purple and sky accents ---------- */
+/* Primary calls to action are purple pills (black on hover); tile buttons on photos stay black. */
+body.zuvia-theme .hero .button-container a.button,
+body.zuvia-theme .hero a.button {
+  background: var(--zuvia-purple);
+  border-color: var(--zuvia-purple);
+}
+
+body.zuvia-theme .hero .button-container a.button:hover,
+body.zuvia-theme .hero a.button:hover {
+  background: var(--zuvia-black);
+  border-color: var(--zuvia-black);
+}
+
+/* The hero CTA also carries .cta-button, whose rule above is !important */
+body.zuvia-theme .hero .cta-button a.button {
+  background-color: var(--zuvia-purple) !important;
+  border-color: var(--zuvia-purple) !important;
+}
+
+body.zuvia-theme .hero .cta-button a.button:hover {
+  background-color: var(--zuvia-black) !important;
+  border-color: var(--zuvia-black) !important;
+}
+
+body.zuvia-theme main .product-detail .pd-btn {
+  border-radius: 999px;
+  font-family: var(--zuvia-font-body);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+body.zuvia-theme main .product-detail .pd-btn-primary {
+  background: var(--zuvia-purple);
+  border-color: var(--zuvia-purple);
+  color: #fff;
+}
+
+body.zuvia-theme main .product-detail .pd-btn-primary:hover {
+  background: var(--zuvia-black);
+  border-color: var(--zuvia-black);
+}
+
+body.zuvia-theme main .product-detail .pd-btn-secondary {
+  background: #fff;
+  border-color: var(--zuvia-purple);
+  color: var(--zuvia-purple);
+}
+
+body.zuvia-theme main .product-detail .pd-btn-secondary:hover {
+  background: var(--zuvia-sky-soft);
+  border-color: var(--zuvia-purple);
+  color: var(--zuvia-purple-dark);
+}
+
+body.zuvia-theme header nav .nav-tools a[href*="sign"]:hover {
+  background: var(--zuvia-purple);
+  border-color: var(--zuvia-purple);
+}
+
+body.zuvia-theme header nav .nav-sections a:hover,
+body.zuvia-theme header nav .nav-sections a:focus-visible {
+  color: var(--zuvia-purple);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.5rem;
+}
+
+body.zuvia-theme .cart-badge {
+  background-color: var(--zuvia-purple);
+  color: #fff;
+}
+
+body.zuvia-theme .cpl-card-category {
+  color: var(--zuvia-purple);
+}
+
+body.zuvia-theme .cpl-card:hover .cpl-card-title {
+  color: var(--zuvia-purple);
+}
+
+body.zuvia-theme main input:focus,
+body.zuvia-theme main select:focus,
+body.zuvia-theme main textarea:focus {
+  border-color: var(--zuvia-purple);
+  outline: 3px solid var(--zuvia-sky);
+  outline-offset: 0;
+}
+
+body.zuvia-theme :focus-visible {
+  outline: 2px solid var(--zuvia-purple);
+  outline-offset: 2px;
+}
+
+body.zuvia-theme ::selection {
+  background: var(--zuvia-sky);
+  color: var(--zuvia-black);
+}
