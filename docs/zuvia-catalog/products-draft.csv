@@ -1,101 +1,101 @@
 sku,name,category,price,cf_folder,image_file,description
-ZW-001,Mila Top-Handle Bag,zuvia:women/handbags,128,/content/dam/zuvia/en/fragments/products/women,zw-001.jpg,
-ZW-002,Aria Shoulder Bag,zuvia:women/handbags,118,/content/dam/zuvia/en/fragments/products/women,zw-002.jpg,
-ZW-003,Nova Hobo Bag,zuvia:women/handbags,112,/content/dam/zuvia/en/fragments/products/women,zw-003.jpg,
-ZW-004,Lena Bucket Bag,zuvia:women/handbags,104,/content/dam/zuvia/en/fragments/products/women,zw-004.jpg,
-ZW-005,Rosa Frame Bag,zuvia:women/handbags,136,/content/dam/zuvia/en/fragments/products/women,zw-005.jpg,
-ZW-006,Isla Mini Handbag,zuvia:women/handbags,88,/content/dam/zuvia/en/fragments/products/women,zw-006.jpg,
-ZW-007,Clara Structured Handbag,zuvia:women/handbags,142,/content/dam/zuvia/en/fragments/products/women,zw-007.jpg,
-ZW-008,Vera Leather Satchel,zuvia:women/satchels,158,/content/dam/zuvia/en/fragments/products/women,zw-008.jpg,
-ZW-009,Hazel Mini Satchel,zuvia:women/satchels,98,/content/dam/zuvia/en/fragments/products/women,zw-009.jpg,
-ZW-010,Ivy Double-Zip Satchel,zuvia:women/satchels,132,/content/dam/zuvia/en/fragments/products/women,zw-010.jpg,
-ZW-011,June Saddle Satchel,zuvia:women/satchels,124,/content/dam/zuvia/en/fragments/products/women,zw-011.jpg,
-ZW-012,Olive Work Satchel,zuvia:women/satchels,148,/content/dam/zuvia/en/fragments/products/women,zw-012.jpg,
-ZW-013,Everyday Canvas Tote,zuvia:women/totes,44,/content/dam/zuvia/en/fragments/products/women,zw-013.jpg,
-ZW-014,Market Leather Tote,zuvia:women/totes,128,/content/dam/zuvia/en/fragments/products/women,zw-014.jpg,
-ZW-015,Commuter Laptop Tote,zuvia:women/totes,118,/content/dam/zuvia/en/fragments/products/women,zw-015.jpg,
-ZW-016,Reversible Beach Tote,zuvia:women/totes,58,/content/dam/zuvia/en/fragments/products/women,zw-016.jpg,
-ZW-017,Luna Crossbody Bag,zuvia:women/sling-crossbody,64,/content/dam/zuvia/en/fragments/products/women,zw-017.jpg,
-ZW-018,Petal Camera Bag,zuvia:women/sling-crossbody,72,/content/dam/zuvia/en/fragments/products/women,zw-018.jpg,
-ZW-019,Mira Phone Crossbody,zuvia:women/sling-crossbody,48,/content/dam/zuvia/en/fragments/products/women,zw-019.jpg,
-ZW-020,Sienna Sling Bag,zuvia:women/sling-crossbody,58,/content/dam/zuvia/en/fragments/products/women,zw-020.jpg,
-ZW-021,Dot Chain Crossbody,zuvia:women/sling-crossbody,82,/content/dam/zuvia/en/fragments/products/women,zw-021.jpg,
-ZW-022,Tess Belt Bag,zuvia:women/sling-crossbody,46,/content/dam/zuvia/en/fragments/products/women,zw-022.jpg,
-ZW-023,Ella Mini Backpack,zuvia:women/backpacks,78,/content/dam/zuvia/en/fragments/products/women,zw-023.jpg,
-ZW-024,City Slim Backpack,zuvia:women/backpacks,92,/content/dam/zuvia/en/fragments/products/women,zw-024.jpg,
-ZW-025,Quilted Puffer Backpack,zuvia:women/backpacks,86,/content/dam/zuvia/en/fragments/products/women,zw-025.jpg,
-ZW-026,Drawstring Leather Backpack,zuvia:women/backpacks,112,/content/dam/zuvia/en/fragments/products/women,zw-026.jpg,
-ZW-027,Zip-Around Wallet,zuvia:women/wallets,58,/content/dam/zuvia/en/fragments/products/women,zw-027.jpg,
-ZW-028,Slim Card Case,zuvia:women/wallets,32,/content/dam/zuvia/en/fragments/products/women,zw-028.jpg,
-ZW-029,Wristlet Wallet,zuvia:women/wallets,42,/content/dam/zuvia/en/fragments/products/women,zw-029.jpg,
-ZW-030,Trifold Leather Wallet,zuvia:women/wallets,54,/content/dam/zuvia/en/fragments/products/women,zw-030.jpg,
-ZM-001,Atlas Everyday Backpack,zuvia:men/backpacks,96,/content/dam/zuvia/en/fragments/products/men,zm-001.jpg,
-ZM-002,Ridge Laptop Backpack,zuvia:men/backpacks,118,/content/dam/zuvia/en/fragments/products/men,zm-002.jpg,
-ZM-003,Urban Rolltop Backpack,zuvia:men/backpacks,108,/content/dam/zuvia/en/fragments/products/men,zm-003.jpg,
-ZM-004,Canvas Rucksack,zuvia:men/backpacks,88,/content/dam/zuvia/en/fragments/products/men,zm-004.jpg,
-ZM-005,Commuter Pro Backpack,zuvia:men/backpacks,132,/content/dam/zuvia/en/fragments/products/men,zm-005.jpg,
-ZM-006,Minimal Daypack,zuvia:men/backpacks,72,/content/dam/zuvia/en/fragments/products/men,zm-006.jpg,
-ZM-007,Weatherproof Tech Backpack,zuvia:men/backpacks,126,/content/dam/zuvia/en/fragments/products/men,zm-007.jpg,
-ZM-008,Edge Sling Bag,zuvia:men/sling-crossbody,64,/content/dam/zuvia/en/fragments/products/men,zm-008.jpg,
-ZM-009,Compact Chest Bag,zuvia:men/sling-crossbody,56,/content/dam/zuvia/en/fragments/products/men,zm-009.jpg,
-ZM-010,Utility Crossbody,zuvia:men/sling-crossbody,68,/content/dam/zuvia/en/fragments/products/men,zm-010.jpg,
-ZM-011,Nylon Waist Bag,zuvia:men/sling-crossbody,42,/content/dam/zuvia/en/fragments/products/men,zm-011.jpg,
-ZM-012,Leather Messenger Sling,zuvia:men/sling-crossbody,92,/content/dam/zuvia/en/fragments/products/men,zm-012.jpg,
-ZM-013,Classic Messenger Bag,zuvia:men/messenger-briefcases,118,/content/dam/zuvia/en/fragments/products/men,zm-013.jpg,
-ZM-014,Slim Leather Briefcase,zuvia:men/messenger-briefcases,168,/content/dam/zuvia/en/fragments/products/men,zm-014.jpg,
-ZM-015,Canvas Field Messenger,zuvia:men/messenger-briefcases,94,/content/dam/zuvia/en/fragments/products/men,zm-015.jpg,
-ZM-016,Expandable Work Briefcase,zuvia:men/messenger-briefcases,158,/content/dam/zuvia/en/fragments/products/men,zm-016.jpg,
-ZM-017,Laptop Portfolio Case,zuvia:men/messenger-briefcases,84,/content/dam/zuvia/en/fragments/products/men,zm-017.jpg,
-ZM-018,Bifold Leather Wallet,zuvia:men/wallets,48,/content/dam/zuvia/en/fragments/products/men,zm-018.jpg,
-ZM-019,RFID Card Holder,zuvia:men/wallets,34,/content/dam/zuvia/en/fragments/products/men,zm-019.jpg,
-ZM-020,Money Clip Wallet,zuvia:men/wallets,38,/content/dam/zuvia/en/fragments/products/men,zm-020.jpg,
-ZM-021,Coin Pouch Wallet,zuvia:men/wallets,28,/content/dam/zuvia/en/fragments/products/men,zm-021.jpg,
-ZM-022,Travel Passport Wallet,zuvia:men/wallets,44,/content/dam/zuvia/en/fragments/products/men,zm-022.jpg,
-ZM-023,Leather Belt,zuvia:men/accessories,52,/content/dam/zuvia/en/fragments/products/men,zm-023.jpg,
-ZM-024,Key Organizer,zuvia:men/accessories,24,/content/dam/zuvia/en/fragments/products/men,zm-024.jpg,
-ZM-025,Tech Cable Pouch,zuvia:men/accessories,26,/content/dam/zuvia/en/fragments/products/men,zm-025.jpg,
-ZT-001,Weekender Duffel,zuvia:travel/travel-bags,138,/content/dam/zuvia/en/fragments/products/travel,zt-001.jpg,
-ZT-002,Foldable Travel Duffel,zuvia:travel/travel-bags,64,/content/dam/zuvia/en/fragments/products/travel,zt-002.jpg,
-ZT-003,Gym-to-Getaway Duffel,zuvia:travel/travel-bags,96,/content/dam/zuvia/en/fragments/products/travel,zt-003.jpg,
-ZT-004,Leather Holdall,zuvia:travel/travel-bags,188,/content/dam/zuvia/en/fragments/products/travel,zt-004.jpg,
-ZT-005,Wheeled Duffel,zuvia:travel/travel-bags,168,/content/dam/zuvia/en/fragments/products/travel,zt-005.jpg,
-ZT-006,Garment Travel Bag,zuvia:travel/travel-bags,124,/content/dam/zuvia/en/fragments/products/travel,zt-006.jpg,
-ZT-007,40L Carry-On Backpack,zuvia:travel/travel-backpacks,148,/content/dam/zuvia/en/fragments/products/travel,zt-007.jpg,
-ZT-008,Explorer Travel Pack,zuvia:travel/travel-backpacks,132,/content/dam/zuvia/en/fragments/products/travel,zt-008.jpg,
-ZT-009,Anti-Theft Travel Backpack,zuvia:travel/travel-backpacks,112,/content/dam/zuvia/en/fragments/products/travel,zt-009.jpg,
-ZT-010,Packable Daypack,zuvia:travel/travel-backpacks,38,/content/dam/zuvia/en/fragments/products/travel,zt-010.jpg,
-ZT-011,Convertible Travel Pack,zuvia:travel/travel-backpacks,156,/content/dam/zuvia/en/fragments/products/travel,zt-011.jpg,
-ZT-012,Cabin Spinner Case,zuvia:travel/luggage,198,/content/dam/zuvia/en/fragments/products/travel,zt-012.jpg,
-ZT-013,Medium Check-In Spinner,zuvia:travel/luggage,238,/content/dam/zuvia/en/fragments/products/travel,zt-013.jpg,
-ZT-014,Large Check-In Spinner,zuvia:travel/luggage,268,/content/dam/zuvia/en/fragments/products/travel,zt-014.jpg,
-ZT-015,Underseat Carry-On,zuvia:travel/luggage,148,/content/dam/zuvia/en/fragments/products/travel,zt-015.jpg,
-ZT-016,Packing Cube Set,zuvia:travel/travel-accessories,42,/content/dam/zuvia/en/fragments/products/travel,zt-016.jpg,
-ZT-017,Hanging Toiletry Bag,zuvia:travel/travel-accessories,36,/content/dam/zuvia/en/fragments/products/travel,zt-017.jpg,
-ZT-018,Tech Organizer,zuvia:travel/travel-accessories,32,/content/dam/zuvia/en/fragments/products/travel,zt-018.jpg,
-ZT-019,Luggage Tag Set,zuvia:travel/travel-accessories,18,/content/dam/zuvia/en/fragments/products/travel,zt-019.jpg,
-ZT-020,Travel Neck Pillow,zuvia:travel/travel-accessories,28,/content/dam/zuvia/en/fragments/products/travel,zt-020.jpg,
-ZL-001,Atelier Leather Backpack,zuvia:luxury/luxury-backpacks,428,/content/dam/zuvia/en/fragments/products/luxury,zl-001.jpg,
-ZL-002,Heritage Monogram Backpack,zuvia:luxury/luxury-backpacks,495,/content/dam/zuvia/en/fragments/products/luxury,zl-002.jpg,
-ZL-003,Noir Calfskin Backpack,zuvia:luxury/luxury-backpacks,465,/content/dam/zuvia/en/fragments/products/luxury,zl-003.jpg,
-ZL-004,Atelier Mini Backpack,zuvia:luxury/luxury-backpacks,348,/content/dam/zuvia/en/fragments/products/luxury,zl-004.jpg,
-ZL-005,Executive Leather Backpack,zuvia:luxury/luxury-backpacks,520,/content/dam/zuvia/en/fragments/products/luxury,zl-005.jpg,
-ZL-006,Woven Leather Backpack,zuvia:luxury/luxury-backpacks,458,/content/dam/zuvia/en/fragments/products/luxury,zl-006.jpg,
-ZL-007,Atelier Top-Handle Bag,zuvia:luxury/luxury-handbags,595,/content/dam/zuvia/en/fragments/products/luxury,zl-007.jpg,
-ZL-008,Signature Quilted Bag,zuvia:luxury/luxury-handbags,640,/content/dam/zuvia/en/fragments/products/luxury,zl-008.jpg,
-ZL-009,Croc-Embossed Satchel,zuvia:luxury/luxury-handbags,565,/content/dam/zuvia/en/fragments/products/luxury,zl-009.jpg,
-ZL-010,Evening Clutch,zuvia:luxury/luxury-handbags,345,/content/dam/zuvia/en/fragments/products/luxury,zl-010.jpg,
-ZL-011,Atelier Bucket Bag,zuvia:luxury/luxury-handbags,498,/content/dam/zuvia/en/fragments/products/luxury,zl-011.jpg,
-ZL-012,Heritage Shoulder Bag,zuvia:luxury/luxury-handbags,610,/content/dam/zuvia/en/fragments/products/luxury,zl-012.jpg,
-ZL-013,Atelier Long Wallet,zuvia:luxury/small-leather-goods,248,/content/dam/zuvia/en/fragments/products/luxury,zl-013.jpg,
-ZL-014,Monogram Card Holder,zuvia:luxury/small-leather-goods,145,/content/dam/zuvia/en/fragments/products/luxury,zl-014.jpg,
-ZL-015,Calfskin Key Pouch,zuvia:luxury/small-leather-goods,120,/content/dam/zuvia/en/fragments/products/luxury,zl-015.jpg,
-ZL-016,Heritage Passport Cover,zuvia:luxury/small-leather-goods,165,/content/dam/zuvia/en/fragments/products/luxury,zl-016.jpg,
-ZL-017,Atelier Bag Charm,zuvia:luxury/small-leather-goods,95,/content/dam/zuvia/en/fragments/products/luxury,zl-017.jpg,
-ZG-001,Zuvia Digital Gift Card $25,zuvia:gift-cards,25,/content/dam/zuvia/en/fragments/products/gift-cards,zg-001.jpg,
-ZG-002,Zuvia Digital Gift Card $50,zuvia:gift-cards,50,/content/dam/zuvia/en/fragments/products/gift-cards,zg-002.jpg,
-ZG-003,Zuvia Digital Gift Card $100,zuvia:gift-cards,100,/content/dam/zuvia/en/fragments/products/gift-cards,zg-003.jpg,
-ZG-004,Zuvia Digital Gift Card $250,zuvia:gift-cards,250,/content/dam/zuvia/en/fragments/products/gift-cards,zg-004.jpg,
-ZG-005,Zuvia Physical Gift Card $25,zuvia:gift-cards,25,/content/dam/zuvia/en/fragments/products/gift-cards,zg-005.jpg,
-ZG-006,Zuvia Physical Gift Card $50,zuvia:gift-cards,50,/content/dam/zuvia/en/fragments/products/gift-cards,zg-006.jpg,
-ZG-007,Zuvia Physical Gift Card $100,zuvia:gift-cards,100,/content/dam/zuvia/en/fragments/products/gift-cards,zg-007.jpg,
-ZG-008,Zuvia Physical Gift Card $250,zuvia:gift-cards,250,/content/dam/zuvia/en/fragments/products/gift-cards,zg-008.jpg,
+ZW-001,Mila Top-Handle Bag,zuvia:women/handbags,128,/content/dam/zuvia/en/fragments/products/women,zw-001.jpg,"A polished everyday handbag with a roomy main compartment, an inside zip pocket and a detachable shoulder strap. Structured enough for the office and soft enough for the weekend, with smooth faux-leather and gold-tone hardware."
+ZW-002,Aria Shoulder Bag,zuvia:women/handbags,118,/content/dam/zuvia/en/fragments/products/women,zw-002.jpg,"A polished everyday handbag with a roomy main compartment, an inside zip pocket and a detachable shoulder strap. Structured enough for the office and soft enough for the weekend, with smooth faux-leather and gold-tone hardware."
+ZW-003,Nova Hobo Bag,zuvia:women/handbags,112,/content/dam/zuvia/en/fragments/products/women,zw-003.jpg,"A polished everyday handbag with a roomy main compartment, an inside zip pocket and a detachable shoulder strap. Structured enough for the office and soft enough for the weekend, with smooth faux-leather and gold-tone hardware."
+ZW-004,Lena Bucket Bag,zuvia:women/handbags,104,/content/dam/zuvia/en/fragments/products/women,zw-004.jpg,"A polished everyday handbag with a roomy main compartment, an inside zip pocket and a detachable shoulder strap. Structured enough for the office and soft enough for the weekend, with smooth faux-leather and gold-tone hardware."
+ZW-005,Rosa Frame Bag,zuvia:women/handbags,136,/content/dam/zuvia/en/fragments/products/women,zw-005.jpg,"A polished everyday handbag with a roomy main compartment, an inside zip pocket and a detachable shoulder strap. Structured enough for the office and soft enough for the weekend, with smooth faux-leather and gold-tone hardware."
+ZW-006,Isla Mini Handbag,zuvia:women/handbags,88,/content/dam/zuvia/en/fragments/products/women,zw-006.jpg,"A polished everyday handbag with a roomy main compartment, an inside zip pocket and a detachable shoulder strap. Structured enough for the office and soft enough for the weekend, with smooth faux-leather and gold-tone hardware."
+ZW-007,Clara Structured Handbag,zuvia:women/handbags,142,/content/dam/zuvia/en/fragments/products/women,zw-007.jpg,"A polished everyday handbag with a roomy main compartment, an inside zip pocket and a detachable shoulder strap. Structured enough for the office and soft enough for the weekend, with smooth faux-leather and gold-tone hardware."
+ZW-008,Vera Leather Satchel,zuvia:women/satchels,158,/content/dam/zuvia/en/fragments/products/women,zw-008.jpg,"A classic satchel with a flap front, top handle and adjustable cross-body strap. Organised inside with slip pockets for your phone, keys and cards, and room for a small tablet."
+ZW-009,Hazel Mini Satchel,zuvia:women/satchels,98,/content/dam/zuvia/en/fragments/products/women,zw-009.jpg,"A classic satchel with a flap front, top handle and adjustable cross-body strap. Organised inside with slip pockets for your phone, keys and cards, and room for a small tablet."
+ZW-010,Ivy Double-Zip Satchel,zuvia:women/satchels,132,/content/dam/zuvia/en/fragments/products/women,zw-010.jpg,"A classic satchel with a flap front, top handle and adjustable cross-body strap. Organised inside with slip pockets for your phone, keys and cards, and room for a small tablet."
+ZW-011,June Saddle Satchel,zuvia:women/satchels,124,/content/dam/zuvia/en/fragments/products/women,zw-011.jpg,"A classic satchel with a flap front, top handle and adjustable cross-body strap. Organised inside with slip pockets for your phone, keys and cards, and room for a small tablet."
+ZW-012,Olive Work Satchel,zuvia:women/satchels,148,/content/dam/zuvia/en/fragments/products/women,zw-012.jpg,"A classic satchel with a flap front, top handle and adjustable cross-body strap. Organised inside with slip pockets for your phone, keys and cards, and room for a small tablet."
+ZW-013,Everyday Canvas Tote,zuvia:women/totes,44,/content/dam/zuvia/en/fragments/products/women,zw-013.jpg,"A big, easy tote that carries a laptop, a water bottle and everything else you need for the day. Sturdy handles, a magnetic closure and an inside zip pocket keep it practical."
+ZW-014,Market Leather Tote,zuvia:women/totes,128,/content/dam/zuvia/en/fragments/products/women,zw-014.jpg,"A big, easy tote that carries a laptop, a water bottle and everything else you need for the day. Sturdy handles, a magnetic closure and an inside zip pocket keep it practical."
+ZW-015,Commuter Laptop Tote,zuvia:women/totes,118,/content/dam/zuvia/en/fragments/products/women,zw-015.jpg,"A big, easy tote that carries a laptop, a water bottle and everything else you need for the day. Sturdy handles, a magnetic closure and an inside zip pocket keep it practical."
+ZW-016,Reversible Beach Tote,zuvia:women/totes,58,/content/dam/zuvia/en/fragments/products/women,zw-016.jpg,"A big, easy tote that carries a laptop, a water bottle and everything else you need for the day. Sturdy handles, a magnetic closure and an inside zip pocket keep it practical."
+ZW-017,Luna Crossbody Bag,zuvia:women/sling-crossbody,64,/content/dam/zuvia/en/fragments/products/women,zw-017.jpg,"A compact cross-body bag that keeps your essentials close and your hands free. Adjustable strap, secure zip closure and a quick-grab front pocket for your phone."
+ZW-018,Petal Camera Bag,zuvia:women/sling-crossbody,72,/content/dam/zuvia/en/fragments/products/women,zw-018.jpg,"A compact cross-body bag that keeps your essentials close and your hands free. Adjustable strap, secure zip closure and a quick-grab front pocket for your phone."
+ZW-019,Mira Phone Crossbody,zuvia:women/sling-crossbody,48,/content/dam/zuvia/en/fragments/products/women,zw-019.jpg,"A compact cross-body bag that keeps your essentials close and your hands free. Adjustable strap, secure zip closure and a quick-grab front pocket for your phone."
+ZW-020,Sienna Sling Bag,zuvia:women/sling-crossbody,58,/content/dam/zuvia/en/fragments/products/women,zw-020.jpg,"A compact cross-body bag that keeps your essentials close and your hands free. Adjustable strap, secure zip closure and a quick-grab front pocket for your phone."
+ZW-021,Dot Chain Crossbody,zuvia:women/sling-crossbody,82,/content/dam/zuvia/en/fragments/products/women,zw-021.jpg,"A compact cross-body bag that keeps your essentials close and your hands free. Adjustable strap, secure zip closure and a quick-grab front pocket for your phone."
+ZW-022,Tess Belt Bag,zuvia:women/sling-crossbody,46,/content/dam/zuvia/en/fragments/products/women,zw-022.jpg,"A compact cross-body bag that keeps your essentials close and your hands free. Adjustable strap, secure zip closure and a quick-grab front pocket for your phone."
+ZW-023,Ella Mini Backpack,zuvia:women/backpacks,78,/content/dam/zuvia/en/fragments/products/women,zw-023.jpg,"A sleek backpack with a padded laptop sleeve, padded straps and a hidden back pocket for valuables. Water-resistant fabric and a clean silhouette that works from commute to weekend."
+ZW-024,City Slim Backpack,zuvia:women/backpacks,92,/content/dam/zuvia/en/fragments/products/women,zw-024.jpg,"A sleek backpack with a padded laptop sleeve, padded straps and a hidden back pocket for valuables. Water-resistant fabric and a clean silhouette that works from commute to weekend."
+ZW-025,Quilted Puffer Backpack,zuvia:women/backpacks,86,/content/dam/zuvia/en/fragments/products/women,zw-025.jpg,"A sleek backpack with a padded laptop sleeve, padded straps and a hidden back pocket for valuables. Water-resistant fabric and a clean silhouette that works from commute to weekend."
+ZW-026,Drawstring Leather Backpack,zuvia:women/backpacks,112,/content/dam/zuvia/en/fragments/products/women,zw-026.jpg,"A sleek backpack with a padded laptop sleeve, padded straps and a hidden back pocket for valuables. Water-resistant fabric and a clean silhouette that works from commute to weekend."
+ZW-027,Zip-Around Wallet,zuvia:women/wallets,58,/content/dam/zuvia/en/fragments/products/women,zw-027.jpg,"A slim wallet with card slots, a bill compartment and a zip coin pocket. RFID-blocking lining keeps your cards safe, and it slips easily into any bag."
+ZW-028,Slim Card Case,zuvia:women/wallets,32,/content/dam/zuvia/en/fragments/products/women,zw-028.jpg,"A slim wallet with card slots, a bill compartment and a zip coin pocket. RFID-blocking lining keeps your cards safe, and it slips easily into any bag."
+ZW-029,Wristlet Wallet,zuvia:women/wallets,42,/content/dam/zuvia/en/fragments/products/women,zw-029.jpg,"A slim wallet with card slots, a bill compartment and a zip coin pocket. RFID-blocking lining keeps your cards safe, and it slips easily into any bag."
+ZW-030,Trifold Leather Wallet,zuvia:women/wallets,54,/content/dam/zuvia/en/fragments/products/women,zw-030.jpg,"A slim wallet with card slots, a bill compartment and a zip coin pocket. RFID-blocking lining keeps your cards safe, and it slips easily into any bag."
+ZM-001,Atlas Everyday Backpack,zuvia:men/backpacks,96,/content/dam/zuvia/en/fragments/products/men,zm-001.jpg,"A sleek backpack with a padded laptop sleeve, padded straps and a hidden back pocket for valuables. Water-resistant fabric and a clean silhouette that works from commute to weekend."
+ZM-002,Ridge Laptop Backpack,zuvia:men/backpacks,118,/content/dam/zuvia/en/fragments/products/men,zm-002.jpg,"A sleek backpack with a padded laptop sleeve, padded straps and a hidden back pocket for valuables. Water-resistant fabric and a clean silhouette that works from commute to weekend."
+ZM-003,Urban Rolltop Backpack,zuvia:men/backpacks,108,/content/dam/zuvia/en/fragments/products/men,zm-003.jpg,"A sleek backpack with a padded laptop sleeve, padded straps and a hidden back pocket for valuables. Water-resistant fabric and a clean silhouette that works from commute to weekend."
+ZM-004,Canvas Rucksack,zuvia:men/backpacks,88,/content/dam/zuvia/en/fragments/products/men,zm-004.jpg,"A sleek backpack with a padded laptop sleeve, padded straps and a hidden back pocket for valuables. Water-resistant fabric and a clean silhouette that works from commute to weekend."
+ZM-005,Commuter Pro Backpack,zuvia:men/backpacks,132,/content/dam/zuvia/en/fragments/products/men,zm-005.jpg,"A sleek backpack with a padded laptop sleeve, padded straps and a hidden back pocket for valuables. Water-resistant fabric and a clean silhouette that works from commute to weekend."
+ZM-006,Minimal Daypack,zuvia:men/backpacks,72,/content/dam/zuvia/en/fragments/products/men,zm-006.jpg,"A sleek backpack with a padded laptop sleeve, padded straps and a hidden back pocket for valuables. Water-resistant fabric and a clean silhouette that works from commute to weekend."
+ZM-007,Weatherproof Tech Backpack,zuvia:men/backpacks,126,/content/dam/zuvia/en/fragments/products/men,zm-007.jpg,"A sleek backpack with a padded laptop sleeve, padded straps and a hidden back pocket for valuables. Water-resistant fabric and a clean silhouette that works from commute to weekend."
+ZM-008,Edge Sling Bag,zuvia:men/sling-crossbody,64,/content/dam/zuvia/en/fragments/products/men,zm-008.jpg,"A compact cross-body bag that keeps your essentials close and your hands free. Adjustable strap, secure zip closure and a quick-grab front pocket for your phone."
+ZM-009,Compact Chest Bag,zuvia:men/sling-crossbody,56,/content/dam/zuvia/en/fragments/products/men,zm-009.jpg,"A compact cross-body bag that keeps your essentials close and your hands free. Adjustable strap, secure zip closure and a quick-grab front pocket for your phone."
+ZM-010,Utility Crossbody,zuvia:men/sling-crossbody,68,/content/dam/zuvia/en/fragments/products/men,zm-010.jpg,"A compact cross-body bag that keeps your essentials close and your hands free. Adjustable strap, secure zip closure and a quick-grab front pocket for your phone."
+ZM-011,Nylon Waist Bag,zuvia:men/sling-crossbody,42,/content/dam/zuvia/en/fragments/products/men,zm-011.jpg,"A compact cross-body bag that keeps your essentials close and your hands free. Adjustable strap, secure zip closure and a quick-grab front pocket for your phone."
+ZM-012,Leather Messenger Sling,zuvia:men/sling-crossbody,92,/content/dam/zuvia/en/fragments/products/men,zm-012.jpg,"A compact cross-body bag that keeps your essentials close and your hands free. Adjustable strap, secure zip closure and a quick-grab front pocket for your phone."
+ZM-013,Classic Messenger Bag,zuvia:men/messenger-briefcases,118,/content/dam/zuvia/en/fragments/products/men,zm-013.jpg,"A work-ready bag with a padded laptop compartment, document sleeve and organiser panel. Carry it by the handle or wear it with the adjustable, padded shoulder strap."
+ZM-014,Slim Leather Briefcase,zuvia:men/messenger-briefcases,168,/content/dam/zuvia/en/fragments/products/men,zm-014.jpg,"A work-ready bag with a padded laptop compartment, document sleeve and organiser panel. Carry it by the handle or wear it with the adjustable, padded shoulder strap."
+ZM-015,Canvas Field Messenger,zuvia:men/messenger-briefcases,94,/content/dam/zuvia/en/fragments/products/men,zm-015.jpg,"A work-ready bag with a padded laptop compartment, document sleeve and organiser panel. Carry it by the handle or wear it with the adjustable, padded shoulder strap."
+ZM-016,Expandable Work Briefcase,zuvia:men/messenger-briefcases,158,/content/dam/zuvia/en/fragments/products/men,zm-016.jpg,"A work-ready bag with a padded laptop compartment, document sleeve and organiser panel. Carry it by the handle or wear it with the adjustable, padded shoulder strap."
+ZM-017,Laptop Portfolio Case,zuvia:men/messenger-briefcases,84,/content/dam/zuvia/en/fragments/products/men,zm-017.jpg,"A work-ready bag with a padded laptop compartment, document sleeve and organiser panel. Carry it by the handle or wear it with the adjustable, padded shoulder strap."
+ZM-018,Bifold Leather Wallet,zuvia:men/wallets,48,/content/dam/zuvia/en/fragments/products/men,zm-018.jpg,"A slim wallet with card slots, a bill compartment and a zip coin pocket. RFID-blocking lining keeps your cards safe, and it slips easily into any bag."
+ZM-019,RFID Card Holder,zuvia:men/wallets,34,/content/dam/zuvia/en/fragments/products/men,zm-019.jpg,"A slim wallet with card slots, a bill compartment and a zip coin pocket. RFID-blocking lining keeps your cards safe, and it slips easily into any bag."
+ZM-020,Money Clip Wallet,zuvia:men/wallets,38,/content/dam/zuvia/en/fragments/products/men,zm-020.jpg,"A slim wallet with card slots, a bill compartment and a zip coin pocket. RFID-blocking lining keeps your cards safe, and it slips easily into any bag."
+ZM-021,Coin Pouch Wallet,zuvia:men/wallets,28,/content/dam/zuvia/en/fragments/products/men,zm-021.jpg,"A slim wallet with card slots, a bill compartment and a zip coin pocket. RFID-blocking lining keeps your cards safe, and it slips easily into any bag."
+ZM-022,Travel Passport Wallet,zuvia:men/wallets,44,/content/dam/zuvia/en/fragments/products/men,zm-022.jpg,"A slim wallet with card slots, a bill compartment and a zip coin pocket. RFID-blocking lining keeps your cards safe, and it slips easily into any bag."
+ZM-023,Leather Belt,zuvia:men/accessories,52,/content/dam/zuvia/en/fragments/products/men,zm-023.jpg,A finishing touch made from the same durable materials as our bags. Designed to keep the little things organised and easy to find.
+ZM-024,Key Organizer,zuvia:men/accessories,24,/content/dam/zuvia/en/fragments/products/men,zm-024.jpg,A finishing touch made from the same durable materials as our bags. Designed to keep the little things organised and easy to find.
+ZM-025,Tech Cable Pouch,zuvia:men/accessories,26,/content/dam/zuvia/en/fragments/products/men,zm-025.jpg,A finishing touch made from the same durable materials as our bags. Designed to keep the little things organised and easy to find.
+ZT-001,Weekender Duffel,zuvia:travel/travel-bags,138,/content/dam/zuvia/en/fragments/products/travel,zt-001.jpg,"A spacious travel bag that fits a long weekend away, with a separate shoe compartment. Durable, water-resistant fabric, strong handles and a padded shoulder strap."
+ZT-002,Foldable Travel Duffel,zuvia:travel/travel-bags,64,/content/dam/zuvia/en/fragments/products/travel,zt-002.jpg,"A spacious travel bag that fits a long weekend away, with a separate shoe compartment. Durable, water-resistant fabric, strong handles and a padded shoulder strap."
+ZT-003,Gym-to-Getaway Duffel,zuvia:travel/travel-bags,96,/content/dam/zuvia/en/fragments/products/travel,zt-003.jpg,"A spacious travel bag that fits a long weekend away, with a separate shoe compartment. Durable, water-resistant fabric, strong handles and a padded shoulder strap."
+ZT-004,Leather Holdall,zuvia:travel/travel-bags,188,/content/dam/zuvia/en/fragments/products/travel,zt-004.jpg,"A spacious travel bag that fits a long weekend away, with a separate shoe compartment. Durable, water-resistant fabric, strong handles and a padded shoulder strap."
+ZT-005,Wheeled Duffel,zuvia:travel/travel-bags,168,/content/dam/zuvia/en/fragments/products/travel,zt-005.jpg,"A spacious travel bag that fits a long weekend away, with a separate shoe compartment. Durable, water-resistant fabric, strong handles and a padded shoulder strap."
+ZT-006,Garment Travel Bag,zuvia:travel/travel-bags,124,/content/dam/zuvia/en/fragments/products/travel,zt-006.jpg,"A spacious travel bag that fits a long weekend away, with a separate shoe compartment. Durable, water-resistant fabric, strong handles and a padded shoulder strap."
+ZT-007,40L Carry-On Backpack,zuvia:travel/travel-backpacks,148,/content/dam/zuvia/en/fragments/products/travel,zt-007.jpg,"A travel backpack that opens flat like a suitcase and fits most airline carry-on limits. Padded laptop sleeve, lockable zips and a luggage pass-through on the back."
+ZT-008,Explorer Travel Pack,zuvia:travel/travel-backpacks,132,/content/dam/zuvia/en/fragments/products/travel,zt-008.jpg,"A travel backpack that opens flat like a suitcase and fits most airline carry-on limits. Padded laptop sleeve, lockable zips and a luggage pass-through on the back."
+ZT-009,Anti-Theft Travel Backpack,zuvia:travel/travel-backpacks,112,/content/dam/zuvia/en/fragments/products/travel,zt-009.jpg,"A travel backpack that opens flat like a suitcase and fits most airline carry-on limits. Padded laptop sleeve, lockable zips and a luggage pass-through on the back."
+ZT-010,Packable Daypack,zuvia:travel/travel-backpacks,38,/content/dam/zuvia/en/fragments/products/travel,zt-010.jpg,"A travel backpack that opens flat like a suitcase and fits most airline carry-on limits. Padded laptop sleeve, lockable zips and a luggage pass-through on the back."
+ZT-011,Convertible Travel Pack,zuvia:travel/travel-backpacks,156,/content/dam/zuvia/en/fragments/products/travel,zt-011.jpg,"A travel backpack that opens flat like a suitcase and fits most airline carry-on limits. Padded laptop sleeve, lockable zips and a luggage pass-through on the back."
+ZT-012,Cabin Spinner Case,zuvia:travel/luggage,198,/content/dam/zuvia/en/fragments/products/travel,zt-012.jpg,A lightweight hard-shell spinner with four 360° wheels and a TSA-approved lock. Expandable main compartment and compression straps keep everything in place.
+ZT-013,Medium Check-In Spinner,zuvia:travel/luggage,238,/content/dam/zuvia/en/fragments/products/travel,zt-013.jpg,A lightweight hard-shell spinner with four 360° wheels and a TSA-approved lock. Expandable main compartment and compression straps keep everything in place.
+ZT-014,Large Check-In Spinner,zuvia:travel/luggage,268,/content/dam/zuvia/en/fragments/products/travel,zt-014.jpg,A lightweight hard-shell spinner with four 360° wheels and a TSA-approved lock. Expandable main compartment and compression straps keep everything in place.
+ZT-015,Underseat Carry-On,zuvia:travel/luggage,148,/content/dam/zuvia/en/fragments/products/travel,zt-015.jpg,A lightweight hard-shell spinner with four 360° wheels and a TSA-approved lock. Expandable main compartment and compression straps keep everything in place.
+ZT-016,Packing Cube Set,zuvia:travel/travel-accessories,42,/content/dam/zuvia/en/fragments/products/travel,zt-016.jpg,"A smart travel extra that keeps your bag tidy and your trip stress-free. Lightweight, packable and easy to wipe clean."
+ZT-017,Hanging Toiletry Bag,zuvia:travel/travel-accessories,36,/content/dam/zuvia/en/fragments/products/travel,zt-017.jpg,"A smart travel extra that keeps your bag tidy and your trip stress-free. Lightweight, packable and easy to wipe clean."
+ZT-018,Tech Organizer,zuvia:travel/travel-accessories,32,/content/dam/zuvia/en/fragments/products/travel,zt-018.jpg,"A smart travel extra that keeps your bag tidy and your trip stress-free. Lightweight, packable and easy to wipe clean."
+ZT-019,Luggage Tag Set,zuvia:travel/travel-accessories,18,/content/dam/zuvia/en/fragments/products/travel,zt-019.jpg,"A smart travel extra that keeps your bag tidy and your trip stress-free. Lightweight, packable and easy to wipe clean."
+ZT-020,Travel Neck Pillow,zuvia:travel/travel-accessories,28,/content/dam/zuvia/en/fragments/products/travel,zt-020.jpg,"A smart travel extra that keeps your bag tidy and your trip stress-free. Lightweight, packable and easy to wipe clean."
+ZL-001,Atelier Leather Backpack,zuvia:luxury/luxury-backpacks,428,/content/dam/zuvia/en/fragments/products/luxury,zl-001.jpg,"From the Zuvia Atelier line: a full-grain leather backpack, hand-finished with brass hardware. Suede-lined interior, padded laptop sleeve and a leather that softens beautifully with time."
+ZL-002,Heritage Monogram Backpack,zuvia:luxury/luxury-backpacks,495,/content/dam/zuvia/en/fragments/products/luxury,zl-002.jpg,"From the Zuvia Atelier line: a full-grain leather backpack, hand-finished with brass hardware. Suede-lined interior, padded laptop sleeve and a leather that softens beautifully with time."
+ZL-003,Noir Calfskin Backpack,zuvia:luxury/luxury-backpacks,465,/content/dam/zuvia/en/fragments/products/luxury,zl-003.jpg,"From the Zuvia Atelier line: a full-grain leather backpack, hand-finished with brass hardware. Suede-lined interior, padded laptop sleeve and a leather that softens beautifully with time."
+ZL-004,Atelier Mini Backpack,zuvia:luxury/luxury-backpacks,348,/content/dam/zuvia/en/fragments/products/luxury,zl-004.jpg,"From the Zuvia Atelier line: a full-grain leather backpack, hand-finished with brass hardware. Suede-lined interior, padded laptop sleeve and a leather that softens beautifully with time."
+ZL-005,Executive Leather Backpack,zuvia:luxury/luxury-backpacks,520,/content/dam/zuvia/en/fragments/products/luxury,zl-005.jpg,"From the Zuvia Atelier line: a full-grain leather backpack, hand-finished with brass hardware. Suede-lined interior, padded laptop sleeve and a leather that softens beautifully with time."
+ZL-006,Woven Leather Backpack,zuvia:luxury/luxury-backpacks,458,/content/dam/zuvia/en/fragments/products/luxury,zl-006.jpg,"From the Zuvia Atelier line: a full-grain leather backpack, hand-finished with brass hardware. Suede-lined interior, padded laptop sleeve and a leather that softens beautifully with time."
+ZL-007,Atelier Top-Handle Bag,zuvia:luxury/luxury-handbags,595,/content/dam/zuvia/en/fragments/products/luxury,zl-007.jpg,"From the Zuvia Atelier line: an Italian leather handbag, hand-stitched and finished with polished hardware. Comes with a dust bag and a detachable leather shoulder strap."
+ZL-008,Signature Quilted Bag,zuvia:luxury/luxury-handbags,640,/content/dam/zuvia/en/fragments/products/luxury,zl-008.jpg,"From the Zuvia Atelier line: an Italian leather handbag, hand-stitched and finished with polished hardware. Comes with a dust bag and a detachable leather shoulder strap."
+ZL-009,Croc-Embossed Satchel,zuvia:luxury/luxury-handbags,565,/content/dam/zuvia/en/fragments/products/luxury,zl-009.jpg,"From the Zuvia Atelier line: an Italian leather handbag, hand-stitched and finished with polished hardware. Comes with a dust bag and a detachable leather shoulder strap."
+ZL-010,Evening Clutch,zuvia:luxury/luxury-handbags,345,/content/dam/zuvia/en/fragments/products/luxury,zl-010.jpg,"From the Zuvia Atelier line: an Italian leather handbag, hand-stitched and finished with polished hardware. Comes with a dust bag and a detachable leather shoulder strap."
+ZL-011,Atelier Bucket Bag,zuvia:luxury/luxury-handbags,498,/content/dam/zuvia/en/fragments/products/luxury,zl-011.jpg,"From the Zuvia Atelier line: an Italian leather handbag, hand-stitched and finished with polished hardware. Comes with a dust bag and a detachable leather shoulder strap."
+ZL-012,Heritage Shoulder Bag,zuvia:luxury/luxury-handbags,610,/content/dam/zuvia/en/fragments/products/luxury,zl-012.jpg,"From the Zuvia Atelier line: an Italian leather handbag, hand-stitched and finished with polished hardware. Comes with a dust bag and a detachable leather shoulder strap."
+ZL-013,Atelier Long Wallet,zuvia:luxury/small-leather-goods,248,/content/dam/zuvia/en/fragments/products/luxury,zl-013.jpg,From the Zuvia Atelier line: a small leather piece crafted from smooth calfskin. Hand-painted edges and a gift box make it an easy luxury gift.
+ZL-014,Monogram Card Holder,zuvia:luxury/small-leather-goods,145,/content/dam/zuvia/en/fragments/products/luxury,zl-014.jpg,From the Zuvia Atelier line: a small leather piece crafted from smooth calfskin. Hand-painted edges and a gift box make it an easy luxury gift.
+ZL-015,Calfskin Key Pouch,zuvia:luxury/small-leather-goods,120,/content/dam/zuvia/en/fragments/products/luxury,zl-015.jpg,From the Zuvia Atelier line: a small leather piece crafted from smooth calfskin. Hand-painted edges and a gift box make it an easy luxury gift.
+ZL-016,Heritage Passport Cover,zuvia:luxury/small-leather-goods,165,/content/dam/zuvia/en/fragments/products/luxury,zl-016.jpg,From the Zuvia Atelier line: a small leather piece crafted from smooth calfskin. Hand-painted edges and a gift box make it an easy luxury gift.
+ZL-017,Atelier Bag Charm,zuvia:luxury/small-leather-goods,95,/content/dam/zuvia/en/fragments/products/luxury,zl-017.jpg,From the Zuvia Atelier line: a small leather piece crafted from smooth calfskin. Hand-painted edges and a gift box make it an easy luxury gift.
+ZG-001,Zuvia Digital Gift Card $25,zuvia:gift-cards,25,/content/dam/zuvia/en/fragments/products/gift-cards,zg-001.jpg,"Send a Zuvia digital gift card worth $25. Delivered by email in minutes, redeemable online and in store, with no expiry date."
+ZG-002,Zuvia Digital Gift Card $50,zuvia:gift-cards,50,/content/dam/zuvia/en/fragments/products/gift-cards,zg-002.jpg,"Send a Zuvia digital gift card worth $50. Delivered by email in minutes, redeemable online and in store, with no expiry date."
+ZG-003,Zuvia Digital Gift Card $100,zuvia:gift-cards,100,/content/dam/zuvia/en/fragments/products/gift-cards,zg-003.jpg,"Send a Zuvia digital gift card worth $100. Delivered by email in minutes, redeemable online and in store, with no expiry date."
+ZG-004,Zuvia Digital Gift Card $250,zuvia:gift-cards,250,/content/dam/zuvia/en/fragments/products/gift-cards,zg-004.jpg,"Send a Zuvia digital gift card worth $250. Delivered by email in minutes, redeemable online and in store, with no expiry date."
+ZG-005,Zuvia Physical Gift Card $25,zuvia:gift-cards,25,/content/dam/zuvia/en/fragments/products/gift-cards,zg-005.jpg,"Send a Zuvia physical gift card worth $25. Arrives in a Zuvia gift envelope, redeemable online and in store, with no expiry date."
+ZG-006,Zuvia Physical Gift Card $50,zuvia:gift-cards,50,/content/dam/zuvia/en/fragments/products/gift-cards,zg-006.jpg,"Send a Zuvia physical gift card worth $50. Arrives in a Zuvia gift envelope, redeemable online and in store, with no expiry date."
+ZG-007,Zuvia Physical Gift Card $100,zuvia:gift-cards,100,/content/dam/zuvia/en/fragments/products/gift-cards,zg-007.jpg,"Send a Zuvia physical gift card worth $100. Arrives in a Zuvia gift envelope, redeemable online and in store, with no expiry date."
+ZG-008,Zuvia Physical Gift Card $250,zuvia:gift-cards,250,/content/dam/zuvia/en/fragments/products/gift-cards,zg-008.jpg,"Send a Zuvia physical gift card worth $250. Arrives in a Zuvia gift envelope, redeemable online and in store, with no expiry date."
