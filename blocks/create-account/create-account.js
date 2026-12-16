@@ -235,7 +235,7 @@ function buildCreateAccountFormDef(config = {}) {
     }] : []),
 
     { id: 'privacyPolicy', name: 'privacyPolicy', fieldType: 'checkbox', label: { value: 'I have read and understand the Privacy and Cookies Policy' }, enum: ['true'], type: 'string', appliedCssClassNames: withConditionalClasses('col-12', showPrivacyPolicy), properties: { colspan: 12 } },
-    { id: 'joinLoyaltyProgram', name: 'joinLoyaltyProgram', fieldType: 'checkbox', label: { value: isZuviaVariant ? 'I want to join Zuvia+ Loyalty Program' : 'I want to join loyalty program' }, enum: ['true'], type: 'string', appliedCssClassNames: withConditionalClasses('col-12 loyalty-program-field', showLoyaltyProgram), properties: isHallibyVariant ? { colspan: 12 } : { variant: 'switch', alignment: 'horizontal', colspan: 12 } },
+    { id: 'joinLoyaltyProgram', name: 'joinLoyaltyProgram', fieldType: 'checkbox', label: { value: isZuviaVariant ? 'I want to join Zuvia Circle' : 'I want to join loyalty program' }, enum: ['true'], type: 'string', appliedCssClassNames: withConditionalClasses('col-12 loyalty-program-field', showLoyaltyProgram), properties: isHallibyVariant ? { colspan: 12 } : { variant: 'switch', alignment: 'horizontal', colspan: 12 } },
   ];
 
   const brandFields = [
@@ -250,8 +250,8 @@ function buildCreateAccountFormDef(config = {}) {
     // Zuvia Variant Fields (own ids so they don't collide with the hidden Luma fields)
     ...(isZuviaVariant ? [
       { id: 'heading-zuvia-know-you-better', fieldType: 'heading', label: { value: 'LET US KNOW YOU BETTER' }, appliedCssClassNames: 'col-12 know-you-better-heading' },
-      { id: 'zuviaShoeSize', name: 'zuviaShoeSize', fieldType: 'drop-down', label: { value: 'Shoe size' }, enum: shoeSizes, enumNames: ['Select...', ...shoeSizes.slice(1)], appliedCssClassNames: 'col-6 zuvia-preference-field', properties: { colspan: 6 } },
-      { id: 'zuviaShirtSize', name: 'zuviaShirtSize', fieldType: 'drop-down', label: { value: 'Shirt size' }, enum: shirtSizes, enumNames: ['Select...', 'S', 'M', 'L', 'XL', 'XXL'], appliedCssClassNames: 'col-6 zuvia-preference-field', properties: { colspan: 6 } },
+      { id: 'zuviaPreferredCategory', name: 'zuviaPreferredCategory', fieldType: 'drop-down', label: { value: 'Preferred category' }, enum: ['', 'women', 'men', 'travel', 'luxury'], enumNames: ['Select...', 'Women', 'Men', 'Travel', 'Luxury'], appliedCssClassNames: 'col-6 zuvia-preference-field', properties: { colspan: 6 } },
+      { id: 'zuviaBagStyle', name: 'zuviaBagStyle', fieldType: 'drop-down', label: { value: 'Favourite bag style' }, enum: ['', 'backpack', 'handbag', 'crossbody', 'tote', 'travel', 'wallet'], enumNames: ['Select...', 'Backpack', 'Handbag', 'Sling / crossbody', 'Tote', 'Travel bag', 'Wallet'], appliedCssClassNames: 'col-6 zuvia-preference-field', properties: { colspan: 6 } },
       { id: 'zuviaFavoriteColor', name: 'zuviaFavoriteColor', fieldType: 'drop-down', label: { value: 'Favorite color' }, enum: favoriteColors, enumNames: ['Select...', 'Black', 'Blue', 'Green', 'Orange', 'Pink', 'Purple', 'Red', 'White', 'Yellow'], appliedCssClassNames: 'col-12 zuvia-preference-field', properties: { colspan: 12 } },
     ] : []),
 
