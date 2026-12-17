@@ -680,3 +680,236 @@ body.zuvia-theme header nav .nav-tools .cart-icon .cart-badge {
 body.zuvia-theme main > .section:last-child > :is(.default-content-wrapper, .cards-wrapper, .category-products-lister-wrapper):last-child {
   padding-bottom: 4rem;
 }
+
+/* ---------- Zuvia Circle page: split content panels, tier table + photo, join form ---------- */
+
+/* 1. "How it works" / "From Circle to Atelier": solid brand panels instead of the white shadowed card with a glowing headline */
+body.zuvia-theme main .hero.image-left,
+body.zuvia-theme main .hero.image-right {
+  box-shadow: none;
+  border-radius: 16px;
+  overflow: hidden;
+  background: transparent;
+  gap: 0;
+  align-items: stretch;
+}
+
+body.zuvia-theme main .hero.image-left > div:first-child,
+body.zuvia-theme main .hero.image-right > div:first-child {
+  display: flex;
+}
+
+body.zuvia-theme main .hero.image-left > div:first-child > div,
+body.zuvia-theme main .hero.image-right > div:first-child > div {
+  width: 100%;
+}
+
+body.zuvia-theme main .hero.image-left > div:first-child picture,
+body.zuvia-theme main .hero.image-right > div:first-child picture {
+  display: block;
+  height: 100%;
+}
+
+body.zuvia-theme main .hero.image-left > div:first-child img,
+body.zuvia-theme main .hero.image-right > div:first-child img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+body.zuvia-theme main .hero.image-right > div:nth-child(2) {
+  padding-left: 3rem;
+}
+
+body.zuvia-theme main .hero.image-left > div:first-child picture,
+body.zuvia-theme main .hero.image-right > div:first-child picture,
+body.zuvia-theme main .hero.image-left > div:first-child img,
+body.zuvia-theme main .hero.image-right > div:first-child img {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+body.zuvia-theme main .hero.image-left > div:nth-child(2),
+body.zuvia-theme main .hero.image-right > div:nth-child(2) {
+  display: flex;
+  align-items: center;
+  padding: 3rem;
+  text-align: left;
+}
+
+body.zuvia-theme main .hero.image-left > div:nth-child(2) > div,
+body.zuvia-theme main .hero.image-right > div:nth-child(2) > div {
+  text-align: left;
+}
+
+body.zuvia-theme main .hero.image-left > div:nth-child(2) { background: var(--zuvia-sky, #a8cae7); }
+body.zuvia-theme main .hero.image-right > div:nth-child(2) { background: var(--zuvia-butter, #fbfaa6); }
+
+body.zuvia-theme main .hero.image-left h2,
+body.zuvia-theme main .hero.image-right h2 {
+  color: #000;
+  text-shadow: none;
+  text-align: left;
+  margin: 0 0 1rem;
+}
+
+body.zuvia-theme main .hero.image-left p,
+body.zuvia-theme main .hero.image-right p,
+body.zuvia-theme main .hero.image-left li,
+body.zuvia-theme main .hero.image-right li {
+  color: #111;
+  text-align: left;
+  text-shadow: none;
+}
+
+body.zuvia-theme main .hero.image-left ul,
+body.zuvia-theme main .hero.image-right ul {
+  margin: 1rem 0 0;
+  padding-left: 1.2rem;
+}
+
+/* 2. Tier table + photo: rounded, evenly aligned */
+body.zuvia-theme main .section-horizontal-widths:not(.join-us-container) picture img {
+  border-radius: 16px;
+}
+
+/* 3. Join form: one centred panel on a sky band, fields like the registration form */
+body.zuvia-theme main .section.join-us-container {
+  border-radius: 16px;
+  background: var(--zuvia-sky, #a8cae7);
+  overflow: hidden;
+  padding: 3rem 1.5rem;
+}
+
+body.zuvia-theme main .section.join-us-container > .section-bg {
+  display: none;
+}
+
+body.zuvia-theme main .section.join-us-container > .default-content-wrapper:empty,
+body.zuvia-theme main .section.join-us-container > .default-content-wrapper:not(:has(*)) {
+  display: none;
+}
+
+body.zuvia-theme main .section.join-us-container .join-us-wrapper {
+  justify-content: center;
+}
+
+body.zuvia-theme main .section.join-us-container .join-us.block {
+  flex: 0 1 640px !important;
+  width: 100% !important;
+  max-width: 640px !important;
+  margin: 0 auto;
+}
+
+body.zuvia-theme main .join-us .heading-wrapper h2,
+body.zuvia-theme main .join-us h2#heading-join-us {
+  color: #000;
+  font-family: var(--heading-font-family, inherit);
+  text-transform: uppercase;
+  text-align: center;
+}
+
+body.zuvia-theme main .join-us label {
+  color: #111;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+body.zuvia-theme main .join-us input[type="text"],
+body.zuvia-theme main .join-us input[type="email"],
+body.zuvia-theme main .join-us input[type="tel"] {
+  height: 44px;
+  border: 1px solid #c9c9c9;
+  border-radius: 8px;
+  background: #fff;
+}
+
+body.zuvia-theme main .join-us input[type="text"]:focus,
+body.zuvia-theme main .join-us input[type="email"]:focus,
+body.zuvia-theme main .join-us input[type="tel"]:focus {
+  border-color: var(--main-accent-color);
+  box-shadow: 0 0 0 3px rgb(87 77 198 / 15%);
+  outline: 0;
+}
+
+body.zuvia-theme main .join-us .field-wrapper.switch input[type="checkbox"]:checked {
+  background: var(--main-accent-color);
+}
+
+body.zuvia-theme main .join-us .submit-wrapper {
+  text-align: center;
+}
+
+body.zuvia-theme main .join-us .submit-wrapper button {
+  border-radius: 999px;
+  padding: 0.9rem 2.2rem;
+  font-family: inherit;
+  letter-spacing: 0.06em;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+body.zuvia-theme main .join-us .submit-wrapper button:hover {
+  background: #000;
+}
+
+@media (max-width: 700px) {
+  body.zuvia-theme main .hero.image-left > div:nth-child(2),
+  body.zuvia-theme main .hero.image-right > div:nth-child(2) {
+    padding: 1.75rem;
+  }
+  body.zuvia-theme main .join-us .field-wrapper {
+    grid-column: 1 / -1;
+  }
+}
+
+body.zuvia-theme main .hero-wrapper + .hero-wrapper {
+  margin-top: 1.5rem;
+}
+
+body.zuvia-theme main .join-us .heading-wrapper h2,
+body.zuvia-theme main .join-us h2#heading-join-us {
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  margin: 0 0 1rem;
+  text-shadow: none;
+}
+
+body.zuvia-theme main .section.join-us-container {
+  margin-top: 2rem;
+}
+
+/* ---------- Header: equal white space above and below the logo row ---------- */
+/* The empty TopRibbon row added 24px of row gap above the logo row only, so the bar was lopsided. */
+body.zuvia-theme header nav > .TopRibbon:not(:has(*)) {
+  display: none;
+}
+
+body.zuvia-theme header nav {
+  row-gap: 0;
+}
+
+@media (width >= 900px) {
+  body.zuvia-theme header nav,
+  body.zuvia-theme header nav[aria-expanded='true'] {
+    padding-top: 22px;
+    padding-bottom: 22px;
+  }
+}
+
+/* Seven nav links: tighten the spacing on narrow desktops so the icons stay on the same row */
+@media (900px <= width < 1180px) {
+  body.zuvia-theme header nav {
+    column-gap: 1.25rem;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  body.zuvia-theme header nav .nav-sections ul {
+    gap: 1rem;
+  }
+
+  body.zuvia-theme header nav .nav-sections ul > li > a {
+    font-size: 0.68rem;
+    letter-spacing: 0.06em;
+  }
+}
