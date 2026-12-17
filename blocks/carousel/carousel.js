@@ -106,15 +106,12 @@ export default function decorate(block) {
     i += 1;
   });
 
-  let carouselPictureBreakpoints = document.body.classList.contains('luma-theme')
+  const carouselPictureBreakpoints = document.body.classList.contains('luma-theme')
     ? [
       { media: '(min-width: 600px)', width: '600' },
       { width: '400' },
     ]
     : [{ width: '750' }];
-  if (document.body.classList.contains('zuvia-theme')) {
-    carouselPictureBreakpoints = [{ media: '(min-width: 600px)', width: '600' }, { width: '400' }];
-  }
 
   slider.querySelectorAll('picture > img').forEach((img) => {
     const optimizedPic = createOptimizedPicture(img.src, img.alt, false, carouselPictureBreakpoints);

@@ -188,9 +188,6 @@ function attachSubmitHandler(block, config) {
       const lumaLoyaltyControl = form.querySelector('[name="lumaLoyalty"]');
       const shouldSendJoinLumaLoyaltyConsent = isElementAvailableAndVisible(lumaLoyaltyControl);
       const joinLumaLoyaltyConsent = Boolean(data.lumaLoyalty);
-      const zuviaLoyaltyControl = form.querySelector('[name="zuviaLoyalty"]');
-      const shouldSendZuviaLoyaltyConsent = isElementAvailableAndVisible(zuviaLoyaltyControl);
-      const loyaltyConsent = Boolean(data.zuviaLoyalty);
       const baseFormUpdates = buildFormDataLayerUpdates(form, DEFAULT_FORM_FIELD_MAP) || {};
 
       if (typeof window.updateDataLayer === 'function') {
@@ -203,7 +200,6 @@ function attachSubmitHandler(block, config) {
             paymentType,
             createAccountConsent,
             ...(shouldSendJoinLumaLoyaltyConsent ? { joinLumaLoyaltyConsent } : {}),
-            ...(shouldSendZuviaLoyaltyConsent ? { loyaltyConsent } : {}),
           },
           true
         );
@@ -232,14 +228,7 @@ export default async function decorate(block) {
   const config = readBlockConfig(block) || {};
   const showCardNumberField = isTruthy(config.showcardnumberfield ?? config['show-card-number-field']);
   const showLoyalty = isTruthy(config['show-loyalty'] ?? config.showloyalty);
-  const isZuvia = document.body.classList.contains('zuvia-theme');
-  const loyaltyFieldName = isZuvia ? 'zuviaLoyalty' : 'lumaLoyalty';
-  const LUMA_LOYALTY_LABEL = 'I want to join Luma+ Loyalty Program';
-  const ZUVIA_LOYALTY_LABEL = 'I want to join Zuvia Circle';
-  const authoredLoyaltyLabel = (config['loyalty-label'] || config.loyaltylabel || '').toString().trim();
-  let loyaltyLabel = authoredLoyaltyLabel || (isZuvia ? ZUVIA_LOYALTY_LABEL : LUMA_LOYALTY_LABEL);
-  // Universal Editor pre-fills the Luma+ default; show Zuvia Circle on Zuvia pages instead.
-  if (isZuvia && loyaltyLabel === LUMA_LOYALTY_LABEL) loyaltyLabel = ZUVIA_LOYALTY_LABEL;
+  const loyaltyLabel = (config['loyalty-label'] || config.loyaltylabel || 'I want to join Luma+ Loyalty Program').toString().trim();
   [...block.children].forEach((row) => {
     row.style.display = 'none';
   });
@@ -405,8 +394,8 @@ export default async function decorate(block) {
               ...(showLoyalty
                 ? [
                     {
-                      id: loyaltyFieldName,
-                      name: loyaltyFieldName,
+                      id: 'lumaLoyalty',
+                      name: 'lumaLoyalty',
                       fieldType: 'checkbox',
                       label: { value: loyaltyLabel },
                       enum: ['true'],
